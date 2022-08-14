@@ -14,14 +14,6 @@ GITTER
 Download
 : https://github.com/dracutdevs/dracut/releases
 
-# Origin and Pronunciation of the name Dracut
-
-Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
-
-So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dracut,+MA,+USA), similar to [Wayland](https://www.google.com/maps/place/Wayland,+MA,+USA) and [Weston](https://www.google.com/maps/place/Weston,+MA,+USA).
-
-According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
-
 # Development
 
 ## Participate
