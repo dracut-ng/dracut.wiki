@@ -23,10 +23,10 @@ According to [http://en.wikipedia.org/wiki/Dracut,_Massachusetts Wikipedia], dra
 
 == Development ==
 
-;Participate
+## Participate
 : See the [wiki:TODO] document for things which still need to be done and [wiki:HACKING] for some instructions on how to get started.  
 
-;GIT
+## GIT
 : [https://github.com/dracutdevs/dracut git@github.com:dracutdevs/dracut.git]
 : [https://github.com/dracutdevs/dracut https://github.com/dracutdevs/dracut.git]
 
@@ -41,5 +41,6 @@ Some general rules for writing modules:
 
 Also, there is an attempt to keep things as distribution-agnostic as possible.  Every distribution has their own tool here and it's not something which is really interesting to have separate across them. So contributions to help decrease the distro dependencies are welcome.
 
-;Running tests with docker
-                                                                                                                                                                                     sudo docker run --privileged --ipc=host --net=host --pid=host --tty --interactive --volume $PWD:/dracut --rm ghcr.io/dracutdevs/fedora:latest /dracut/tools/test-github.sh "TEST-04" 04                                                                                                                                                                       
+## Running tests with docker
+
+`sudo docker run --privileged --ipc=host --net=host --pid=host --tty --interactive --volume $PWD:/dracut --rm ghcr.io/dracutdevs/fedora:latest /dracut/tools/test-github.sh "TEST-04" 04`
