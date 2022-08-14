@@ -18,6 +18,8 @@ Most of the initramfs generation functionality in dracut is provided by a bunch 
 
 They live in the modules subdirectory, and use functionality provided by dracut-functions to do their work. 
 
+Start by reading the [README](https://github.com/dracutdevs/dracut/blob/master/README.md).
+
 See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for information about changes in the releases.
 
 #### Communication
