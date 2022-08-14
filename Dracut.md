@@ -33,4 +33,4 @@ See the github issue tracker for things which still need to be done and [Hacking
 
 Current directory should be at your local dracut directory. The following command executes test 04 the test inside a fedora container (yes, you do need to repeat the number of test you want to run).
 
-`sudo docker run -ti --privileged -v $PWD:/w --rm ghcr.io/dracutdevs/fedora /w/tools/test-github.sh TEST-04 04`
+`sudo docker run -ti --rm --privileged -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh TEST-04 04`
