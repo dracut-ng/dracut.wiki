@@ -27,13 +27,7 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 ## Participate
 See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracutdevs/dracut/blob/docs/HACKING.md) for some instructions on how to get started.
 
-## GIT
-: [https://github.com/dracutdevs/dracut git@github.com:dracutdevs/dracut.git]
-: [https://github.com/dracutdevs/dracut https://github.com/dracutdevs/dracut.git]
-
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
-
-[http://www.kernel.org/pub/linux/utils/boot/dracut/dracut.html#dracut.kernel] [http://www.kernel.org/pub/linux/utils/boot/dracut/dracut.html#id482827]
 
 ## Running tests with docker
 
