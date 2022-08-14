@@ -29,6 +29,8 @@ See the github issue tracker for things which still need to be done and [Hacking
 
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
-## Running tests with docker
+## Running tests with docker 
+
+Current directory should be at your local dracut directory.
 
 `sudo docker run --privileged --ipc=host --net=host --pid=host --tty --interactive --volume $PWD:/dracut --rm ghcr.io/dracutdevs/fedora:latest /dracut/tools/test-github.sh "TEST-04" 04`
