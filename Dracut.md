@@ -4,27 +4,28 @@ Unlike existing initramfs's, dracut's framework attempts at having as little as 
 
 Most of the initramfs generation functionality in dracut is provided by a bunch of generator modules that are sourced by the main dracut tool to install specific functionality into the initramfs. They live in the modules subdirectory, and use functionality provided by dracut-functions to do their work.
 
-See the [https://github.com/dracutdevs/dracut/blob/master/NEWS.md NEWS] for information about changes in the releases.
+Start by reading the [README](https://github.com/dracutdevs/dracut/blob/master/README.md).
 
-;GITTER
+See the [NEWS](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for information about changes in the releases.
+
+GITTER
 : https://gitter.im/dracutdevs/Lobby
 
-;Download
+Download
 : https://github.com/dracutdevs/dracut/releases
-
 
 == Origin and Pronunciation of the name Dracut ==
 
 Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
 
-So, dracut is named after the town [https://www.google.com/maps/place/Dracut,+MA,+USA Dracut], similar to [https://www.google.com/maps/place/Wayland,+MA,+USA Wayland] and [https://www.google.com/maps/place/Weston,+MA,+USA Weston].
+So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dracut,+MA,+USA), similar to [Wayland](https://www.google.com/maps/place/Wayland,+MA,+USA) and [Weston](https://www.google.com/maps/place/Weston,+MA,+USA).
 
-According to [http://en.wikipedia.org/wiki/Dracut,_Massachusetts Wikipedia], dracut it is pronounced: /ˈdreɪkət/
+According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
 
 == Development ==
 
 ## Participate
-: See the [wiki:TODO] document for things which still need to be done and [wiki:HACKING] for some instructions on how to get started.  
+See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracutdevs/dracut/blob/docs/HACKING.md) for some instructions on how to get started.
 
 ## GIT
 : [https://github.com/dracutdevs/dracut git@github.com:dracutdevs/dracut.git]
