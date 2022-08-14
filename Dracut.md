@@ -25,7 +25,7 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 # Development
 
 ## Participate
-See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracutdevs/dracut/blob/docs/HACKING.md) for some instructions on how to get started.
+See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md) for some instructions on how to get started.
 
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
