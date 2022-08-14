@@ -4,7 +4,7 @@ Unlike existing initramfs's, dracut's framework attempts at having as little as 
 
 Most of the initramfs generation functionality in dracut is provided by a bunch of generator modules that are sourced by the main dracut tool to install specific functionality into the initramfs. They live in the modules subdirectory, and use functionality provided by dracut-functions to do their work.
 
-Start by reading the [README](https://github.com/dracutdevs/dracut/blob/master/README.md).
+Make sure you've read the [Home](https://github.com/dracutdevs/dracut/wiki).
 
 See the [NEWS](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for information about changes in the releases.
 
