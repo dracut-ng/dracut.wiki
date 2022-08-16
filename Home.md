@@ -22,12 +22,12 @@ Start by reading the [README](https://github.com/dracutdevs/dracut/blob/master/R
 
 See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for information about changes in the releases.
 
-#### Communication
+# Communication
 [Discussions](https://github.com/dracutdevs/dracut/discussions)
 
 [Gitter (chat)](https://gitter.im/dracutdevs/Lobby)
 
-#### Documentation
+# Documentation
 [Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
 
 [Bootup](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
@@ -36,19 +36,19 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 [Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
 
-#### Presentations
+# Presentations
 [Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
 
 [Talk at FOSDEM 2010](http://laotzu.ftp.acc.umu.se/pub/debian-meetings/2010/fosdem10/high/Dracut_a_generic_modular_initramfs_generation_tool.ogv)
 
-#### Development
+# Development
 [Hacking](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md)
 
 [Repository](https://github.com/dracutdevs/dracut.git)
 
 [Download](https://github.com/dracutdevs/dracut/releases)
 
-#### Origin and history
+# Origin and history
 
 dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, Dave Jones and Jeremy Katz who also did the initial implementation until Harald Hoyer took it under his care and continued it's development from there on.
 
