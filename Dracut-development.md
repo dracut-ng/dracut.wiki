@@ -6,6 +6,12 @@ See the github issue tracker for things which still need to be done and [Hacking
 
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
+Dependencies for the generated initramfs:
+ * shell (bash, dash, mksh) - some features are only supported with bash
+ * udevadm - some features are only supported with systemd-udevd 
+ * switch_root, mount, blkid, kmod
+ * systemd is optional
+
 # Running tests with docker 
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, 0 is significant).
