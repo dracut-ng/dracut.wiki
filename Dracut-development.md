@@ -12,6 +12,12 @@ Dependencies for the generated initramfs:
  * switch_root, mount, blkid, kmod
  * systemd is optional
 
+# Distro wikis/docs
+[Arch](https://wiki.archlinux.org/title/Dracut)
+[Gentoo](https://wiki.gentoo.org/wiki/Dracut)
+[Fedora](https://fedoraproject.org/wiki/Dracut)
+
+
 # Running tests with docker 
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
