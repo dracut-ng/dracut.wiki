@@ -24,6 +24,18 @@ Start by reading the [README](https://github.com/dracutdevs/dracut/blob/master/R
 
 See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for information about changes in the releases.
 
+# Origin and history
+
+dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Jeremy Katz](https://github.com/katzj) and [Dave Jones](https://lwn.net/Articles/317874/) who also did the initial implementation until [Harald Hoyer](https://github.com/haraldh) took it under his care and continued it's development from there on.
+
+The project [started](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927) and [announced](https://lkml.org/lkml/2008/12/17/318) in 2008.
+
+Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
+
+So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dracut,+MA,+USA), similar to [Wayland](https://www.google.com/maps/place/Wayland,+MA,+USA) and [Weston](https://www.google.com/maps/place/Weston,+MA,+USA).
+
+According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
+
 # Communication
 [Discussions](https://github.com/dracutdevs/dracut/discussions)
 
@@ -37,18 +49,6 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 [Configuration](https://github.com/dracutdevs/dracut/blob/master/man/dracut.conf.5.asc)
 
 [Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
-
-# Origin and history
-
-dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Jeremy Katz](https://github.com/katzj) and [Dave Jones](https://lwn.net/Articles/317874/) who also did the initial implementation until [Harald Hoyer](https://github.com/haraldh) took it under his care and continued it's development from there on.
-
-The project [started](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927) and [announced](https://lkml.org/lkml/2008/12/17/318) in 2008.
-
-Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
-
-So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dracut,+MA,+USA), similar to [Wayland](https://www.google.com/maps/place/Wayland,+MA,+USA) and [Weston](https://www.google.com/maps/place/Weston,+MA,+USA).
-
-According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
 
 # Presentations
 [Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
