@@ -1,3 +1,5 @@
+# Dracut
+
 Welcome to the dracut wiki!
 
 dracut is an event driven initramfs infrastructure.
