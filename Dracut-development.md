@@ -9,7 +9,7 @@ See the github issue tracker for things which still need to be done and [Hacking
 
 Module naming conventions
  * "-lib" for library modules
- * "systemd-" for modules dependent on the "systemd" module (dracut-systemd does not follow this convention)
+ * "systemd-" for modules dependent on the "systemd" module (dracut-systemd, lvmmerge does not follow this convention)
  * _rules" - for udev rules 
 
 # Dependencies
