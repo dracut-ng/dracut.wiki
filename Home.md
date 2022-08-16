@@ -48,7 +48,7 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 [Download](https://github.com/dracutdevs/dracut/releases)
 
-#### Origin and History
+#### Origin and history
 
 dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, Dave Jones and Jeremy Katz who also did the initial implementation until Harald Hoyer took it under his care and continued it's development from there on.
 
