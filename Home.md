@@ -52,7 +52,7 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Dave Jones](https://lwn.net/Articles/317874/) and [Jeremy Katz](https://lkml.org/lkml/2008/12/17/318) who also did the initial implementation until [Harald Hoyer](https://en.wikipedia.org/wiki/Harald_Hoyer) took it under his care and continued it's development from there on.
 
-The project in [2008](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927).
+The project started in [2008](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927).
 
 Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
 
