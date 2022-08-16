@@ -61,3 +61,6 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 [Repository](https://github.com/dracutdevs/dracut.git)
 
 [Download](https://github.com/dracutdevs/dracut/releases)
+
+[Development wiki](https://github.com/dracutdevs/dracut/wiki/Dracut-development)
+
