@@ -25,7 +25,7 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 #### Communication
 [Discussions](https://github.com/dracutdevs/dracut/discussions)
 
-[Gitter (Chat)](https://gitter.im/dracutdevs/Lobby)
+[Gitter (chat)](https://gitter.im/dracutdevs/Lobby)
 
 #### Documentation
 [Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
