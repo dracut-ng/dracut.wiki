@@ -46,10 +46,9 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 [Repository](https://github.com/dracutdevs/dracut.git)
 
-#### History
-dracut ( pronounced: /ˈdreɪkət/ ) derived it's name after the dracut town which is around the developer headquarters of Red Hat in Westford, Massachusetts and was the initial brainchild born out of late night scheme of Farce Majeure, Dave Jones and Jeremy Katz who also did the initial implementation until Harald Hoyer took it under his care and continued it's development from there on.
+#### Origin and History
 
-#### Origin and Pronunciation of the name Dracut
+dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, Dave Jones and Jeremy Katz who also did the initial implementation until Harald Hoyer took it under his care and continued it's development from there on.
 
 Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
 
