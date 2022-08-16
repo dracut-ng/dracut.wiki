@@ -38,18 +38,6 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 [Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
 
-# Presentations
-[Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
-
-[Talk at FOSDEM 2010](http://laotzu.ftp.acc.umu.se/pub/debian-meetings/2010/fosdem10/high/Dracut_a_generic_modular_initramfs_generation_tool.ogv)
-
-# Development
-[Hacking](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md)
-
-[Repository](https://github.com/dracutdevs/dracut.git)
-
-[Download](https://github.com/dracutdevs/dracut/releases)
-
 # Origin and history
 
 dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Jeremy Katz](https://github.com/katzj) and [Dave Jones](https://lwn.net/Articles/317874/) who also did the initial implementation until [Harald Hoyer](https://github.com/haraldh) took it under his care and continued it's development from there on.
@@ -62,3 +50,14 @@ So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dr
 
 According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
 
+# Presentations
+[Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
+
+[Talk at FOSDEM 2010](http://laotzu.ftp.acc.umu.se/pub/debian-meetings/2010/fosdem10/high/Dracut_a_generic_modular_initramfs_generation_tool.ogv)
+
+# Development
+[Hacking](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md)
+
+[Repository](https://github.com/dracutdevs/dracut.git)
+
+[Download](https://github.com/dracutdevs/dracut/releases)
