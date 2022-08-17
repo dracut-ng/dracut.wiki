@@ -15,6 +15,7 @@ Module naming conventions
 # Dependencies
 Dependencies for the generated initramfs:
  * shell (bash, dash, mksh) - some features are only supported with bash
+ * glibc or musl
  * udevadm - some features are only supported with systemd-udevd 
  * switch_root, mount, blkid, kmod
  * systemd is optional
