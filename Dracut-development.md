@@ -32,4 +32,4 @@ Current directory should be at your local dracut directory. The following comman
 
 Containers from dracutdevs available for testing: arch, debian, fedora, opensuse .
 
-gentoo container image is being worked on as https://github.com/dracutdevs/dracut/pull/1812 . For the time being you can run tests locally using the the docker.io/0gombi0/dracut:gentoo container image.
+gentoo container image is being worked on as https://github.com/dracutdevs/dracut/pull/1812 . For the time being you can run tests locally using the the docker.io/0gombi0/dracut:gentoo container image (tests "03" would pass).
