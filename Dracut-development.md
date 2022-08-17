@@ -21,8 +21,8 @@ Dependencies for the generated initramfs:
 
 # Distro wikis/docs
  * [Arch](https://wiki.archlinux.org/title/Dracut)
- * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
+ * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
 
 # Running tests with docker 
 
