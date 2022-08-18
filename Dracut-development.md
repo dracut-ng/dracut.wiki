@@ -13,8 +13,7 @@ Dependencies for the generated initramfs:
  * glibc or musl
  * udevadm - some features are only supported with systemd-udevd 
  * switch_root, mount, blkid, kmod
- * systemd is optional
-
+ 
 # Distro wikis/docs
  * [Arch](https://wiki.archlinux.org/title/Dracut)
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
