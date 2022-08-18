@@ -11,7 +11,7 @@ See the github issue tracker for things which still need to be done and [Hacking
 Dependencies for the generated initramfs:
  * shell (bash, dash ) - some features are only supported with bash
  * glibc or musl
- * udevadm - some features are only supported with systemd-udevd 
+ * udev, forks of systemd's udev and related tools are unsupported
  * switch_root, mount, blkid, kmod
  
 # Distro wikis/docs
