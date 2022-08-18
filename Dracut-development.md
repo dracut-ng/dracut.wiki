@@ -7,11 +7,6 @@ See the github issue tracker for things which still need to be done and [Hacking
 # Modules
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
-Module naming conventions
- * "-lib" for library modules
- * "systemd-" for modules dependent on the "systemd" module (except dracut-systemd). lvmmerge does not follow this convention
- * _rules" - for udev rules 
-
 # Dependencies
 Dependencies for the generated initramfs:
  * shell (bash, dash, mksh) - some features are only supported with bash
