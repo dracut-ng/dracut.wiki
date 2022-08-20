@@ -26,7 +26,7 @@ See the [News](https://github.com/dracutdevs/dracut/blob/master/NEWS.md) for inf
 
 # Origin and history
 
-dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Jeremy Katz](https://github.com/katzj) and [Dave Jones](https://lwn.net/Articles/317874/) who also did the initial implementation until [Harald Hoyer](https://github.com/haraldh) took it under his care in [2009](https://github.com/dracutdevs/dracut/commit/65381749c8ed7afb60bc75a4e3e28ee534fbc56b) and continued it's development from there on.
+dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late night scheme of Farce Majeure, [Jeremy Katz](https://github.com/katzj) and [Dave Jones](https://lwn.net/Articles/317874/) who also did the initial implementation until [Harald Hoyer](https://github.com/haraldh) took it under his care in [2009](https://github.com/dracutdevs/dracut/commit/65381749c8ed7afb60bc75a4e3e28ee534fbc56b) and continued it's development from there [on](https://github.com/dracutdevs/dracut/commit/9371dcaba3c58377428eee44bd702fae7b2ab20e).
 
 The project [started](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927) and [announced](https://lkml.org/lkml/2008/12/17/318) in 2008.
 
