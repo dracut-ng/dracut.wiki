@@ -19,7 +19,7 @@ Dependencies for the generated initramfs:
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
 
-# Active committers in 2022
+# Active committers
  * https://github.com/johannbg
  * https://github.com/haraldh
  * https://github.com/Conan-Kudo
