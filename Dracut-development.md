@@ -20,6 +20,7 @@ Dependencies for the generated initramfs:
  * [FedoraDebug](http://fedoraproject.org/wiki/How_to_debug_Dracut_problems)
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
  * [Wikipedia](https://en.wikipedia.org/wiki/Dracut_(software))
+ * [DracutNotes](https://wwoods.fedorapeople.org/doc/dracut-notes.html)
 
 # Active committers
  * [johannbg](https://github.com/johannbg)
