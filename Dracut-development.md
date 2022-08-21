@@ -52,7 +52,7 @@ Dependencies for the generated initramfs:
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
 
-`dracut> docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "04,01"`
+`docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "04,01"`
 
 Containers from dracutdevs available for testing: arch, debian, fedora, opensuse (alphabetical and not priority order).
 
