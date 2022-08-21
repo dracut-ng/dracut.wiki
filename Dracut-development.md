@@ -17,6 +17,7 @@ Dependencies for the generated initramfs:
 # Other wikis/docs
  * [Arch](https://wiki.archlinux.org/title/Dracut)
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
+ * [FedoraDebug](http://fedoraproject.org/wiki/How_to_debug_Dracut_problems)
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
  * [Wikipedia](https://en.wikipedia.org/wiki/Dracut_(software))
 
