@@ -30,10 +30,6 @@ Dependencies for the generated initramfs:
  * [openSUSE](https://github.com/openSUSE/dracut)
  * [Debian](https://salsa.debian.org/debian/dracut)
 
-# Notable projects using dracut
- * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
- * [lorax](https://github.com/weldr/lorax)
-
 # Projects with out of tree dracut modules
  * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
  * [dracut-sshd](https://github.com/gsauthof/dracut-sshd)
@@ -41,6 +37,11 @@ Dependencies for the generated initramfs:
  * [openzfs](https://github.com/openzfs/zfs/tree/master/contrib/dracut)
  * [clevis](https://github.com/latchset/clevis/tree/master/src/luks/systemd/dracut)
  * [tpm2-totp](https://github.com/tpm2-software/tpm2-totp/tree/master/dist/dracut)
+
+# Other notable projects using dracut (without an out of tree dracut module)
+ * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
+ * [lorax](https://github.com/weldr/lorax)
+ * [mkosi](https://github.com/systemd/mkosi)
 
 # Running tests with docker 
 
