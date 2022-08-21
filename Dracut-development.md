@@ -30,7 +30,7 @@ Dependencies for the generated initramfs:
  * [openSUSE](https://github.com/openSUSE/dracut)
  * [Debian](https://salsa.debian.org/debian/dracut)
 
-# Projects with out of tree dracut modules
+# Projects with dracut modules
  * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
  * [dracut-sshd](https://github.com/gsauthof/dracut-sshd)
  * [dracut-crypt-ssh](https://github.com/dracut-crypt-ssh/dracut-crypt-ssh)
@@ -38,7 +38,7 @@ Dependencies for the generated initramfs:
  * [clevis](https://github.com/latchset/clevis/tree/master/src/luks/systemd/dracut)
  * [tpm2-totp](https://github.com/tpm2-software/tpm2-totp/tree/master/dist/dracut)
 
-# Other notable projects using dracut (without an out of tree dracut module)
+# Other notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
  * [lorax](https://github.com/weldr/lorax)
  * [mkosi](https://github.com/systemd/mkosi)
