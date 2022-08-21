@@ -26,11 +26,12 @@ Dependencies for the generated initramfs:
  * [haraldh](https://github.com/haraldh)
  * [Conan-Kudo](https://github.com/Conan-Kudo)
 
-# Notable projects built around dracut
+# Notable projects using dracut
  * https://github.com/livecd-tools/livecd-tools
  * https://github.com/OSInside/kiwi
  * https://github.com/gsauthof/dracut-sshd
  * https://github.com/dracut-crypt-ssh/dracut-crypt-ssh
+ * https://github.com/openzfs/zfs
 
 # Running tests with docker 
 
