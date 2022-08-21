@@ -19,6 +19,15 @@ Dependencies for the generated initramfs:
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
 
+# Active committers in 2022
+ * https://github.com/johannbg
+ * https://github.com/haraldh
+ * https://github.com/Conan-Kudo
+
+# Notable projects built around dracut
+ * https://github.com/livecd-tools/livecd-tools
+ * https://github.com/OSInside/kiwi
+
 # Running tests with docker 
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
