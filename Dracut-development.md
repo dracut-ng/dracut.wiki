@@ -30,6 +30,7 @@ Dependencies for the generated initramfs:
  * https://github.com/livecd-tools/livecd-tools
  * https://github.com/OSInside/kiwi
  * https://github.com/gsauthof/dracut-sshd
+ * https://github.com/dracut-crypt-ssh/dracut-crypt-ssh
 
 # Running tests with docker 
 
