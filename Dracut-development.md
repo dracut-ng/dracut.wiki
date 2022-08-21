@@ -26,12 +26,13 @@ Dependencies for the generated initramfs:
  * [haraldh](https://github.com/haraldh)
  * [Conan-Kudo](https://github.com/Conan-Kudo)
 
-# Notable projects using dracut
- * https://github.com/livecd-tools/livecd-tools
- * https://github.com/OSInside/kiwi
- * https://github.com/gsauthof/dracut-sshd
- * https://github.com/dracut-crypt-ssh/dracut-crypt-ssh
- * https://github.com/openzfs/zfs
+# Out of tree dracut modules
+ * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
+ * [dracut-sshd](https://github.com/gsauthof/dracut-sshd)
+ * [dracut-crypt-ssh](https://github.com/dracut-crypt-ssh/dracut-crypt-ssh)
+ * [openzfs](https://github.com/openzfs/zfs/tree/master/contrib/dracut)
+ * [clevis](https://github.com/latchset/clevis/tree/master/src/luks/systemd/dracut)
+ * [tpm2-totp](https://github.com/tpm2-software/tpm2-totp/tree/master/dist/dracut)
 
 # Notable forks
  * [openSUSE](https://github.com/openSUSE/dracut)
