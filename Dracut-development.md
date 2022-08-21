@@ -22,9 +22,9 @@ Dependencies for the generated initramfs:
  * [Wikipedia](https://en.wikipedia.org/wiki/Dracut_(software))
 
 # Active committers
- * https://github.com/johannbg
- * https://github.com/haraldh
- * https://github.com/Conan-Kudo
+ * [johannbg](https://github.com/johannbg)
+ * [haraldh](https://github.com/haraldh)
+ * [Conan-Kudo](https://github.com/Conan-Kudo)
 
 # Notable projects built around dracut
  * https://github.com/livecd-tools/livecd-tools
