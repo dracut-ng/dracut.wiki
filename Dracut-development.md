@@ -14,10 +14,11 @@ Dependencies for the generated initramfs:
  * udev, forks of systemd's udev and related tools are unsupported
  * switch_root, mount, blkid, kmod
  
-# Distro wikis/docs
+# Other wikis/docs
  * [Arch](https://wiki.archlinux.org/title/Dracut)
  * [Fedora](https://fedoraproject.org/wiki/Dracut)
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
+ * [Wikipedia](https://en.wikipedia.org/wiki/Dracut_(software))
 
 # Active committers
  * https://github.com/johannbg
