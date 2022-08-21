@@ -32,6 +32,7 @@ Dependencies for the generated initramfs:
 
 # Notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
+ * [lorax](https://github.com/weldr/lorax)
 
 # Projects with out of tree dracut modules
  * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
