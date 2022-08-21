@@ -29,6 +29,7 @@ Dependencies for the generated initramfs:
 # Notable projects built around dracut
  * https://github.com/livecd-tools/livecd-tools
  * https://github.com/OSInside/kiwi
+ * https://github.com/gsauthof/dracut-sshd
 
 # Running tests with docker 
 
