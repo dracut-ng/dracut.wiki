@@ -33,6 +33,9 @@ Dependencies for the generated initramfs:
  * https://github.com/dracut-crypt-ssh/dracut-crypt-ssh
  * https://github.com/openzfs/zfs
 
+# Notable forks
+ * [debian](https://salsa.debian.org/debian/dracut)
+
 # Running tests with docker 
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
