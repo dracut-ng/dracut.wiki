@@ -34,7 +34,8 @@ Dependencies for the generated initramfs:
  * https://github.com/openzfs/zfs
 
 # Notable forks
- * [debian](https://salsa.debian.org/debian/dracut)
+ * [openSUSE](https://github.com/openSUSE/dracut)
+ * [Debian](https://salsa.debian.org/debian/dracut)
 
 # Running tests with docker 
 
