@@ -30,11 +30,6 @@ dracut ( pronounced: /ˈdreɪkət/ ) was the initial brainchild born out of late
 
 The project [started](https://github.com/dracutdevs/dracut/commit/ec9315e56222d38fdbfca5f8e47f05c156ce4927) and [announced](https://lkml.org/lkml/2008/12/17/318) in 2008.
 
-Active committers in 2022
- * https://github.com/johannbg
- * https://github.com/haraldh
- * https://github.com/Conan-Kudo
-
 Some people inside Red Hat started to name their projects after cities and villages around the developer headquarters of Red Hat in Westford, Massachusetts.
 
 So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dracut,+MA,+USA), similar to [Wayland](https://www.google.com/maps/place/Wayland,+MA,+USA) and [Weston](https://www.google.com/maps/place/Weston,+MA,+USA).
