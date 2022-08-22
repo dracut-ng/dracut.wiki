@@ -38,6 +38,7 @@ Dependencies for the generated initramfs:
  * [dracut-crypt-ssh](https://github.com/dracut-crypt-ssh/dracut-crypt-ssh)
  * [openzfs](https://github.com/openzfs/zfs/tree/master/contrib/dracut)
  * [clevis](https://github.com/latchset/clevis/tree/master/src/luks/systemd/dracut)
+ * [ignition](https://github.com/coreos/ignition/tree/main/dracut)
  * [stratisd](https://github.com/stratis-storage/stratisd/tree/master/dracut)
  * [tpm2-totp](https://github.com/tpm2-software/tpm2-totp/tree/master/dist/dracut)
  * [anaconda](https://github.com/rhinstaller/anaconda/tree/master/dracut)
