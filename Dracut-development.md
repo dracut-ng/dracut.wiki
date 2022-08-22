@@ -44,6 +44,7 @@ Dependencies for the generated initramfs:
  * [anaconda](https://github.com/rhinstaller/anaconda/tree/master/dracut)
  * [transactional-updates](https://github.com/openSUSE/transactional-update)
  * [afterburn](https://github.com/coreos/afterburn/tree/main/dracut/30afterburn)
+ * [qubes-antievilmaid](https://github.com/QubesOS/qubes-antievilmaid/tree/master/90anti-evil-maid)
 
 # Other notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
