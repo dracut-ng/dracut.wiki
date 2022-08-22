@@ -33,6 +33,7 @@ Dependencies for the generated initramfs:
 
 # Projects with out-of-tree dracut modules
  * [brltty](https://github.com/brltty/brltty/tree/master/Initramfs/Dracut)
+ * [fai](https://github.com/faiproject/fai/tree/master/lib/dracut/80fai-autodiscover)
  * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
  * [dracut-sshd](https://github.com/gsauthof/dracut-sshd)
  * [dracut-crypt-ssh](https://github.com/dracut-crypt-ssh/dracut-crypt-ssh)
