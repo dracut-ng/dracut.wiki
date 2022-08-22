@@ -31,7 +31,7 @@ Dependencies for the generated initramfs:
  * [openSUSE](https://github.com/openSUSE/dracut)
  * [Debian](https://salsa.debian.org/debian/dracut)
 
-# Projects with dracut modules
+# Projects with out-of-tree dracut modules
  * [brltty](https://github.com/brltty/brltty/tree/master/Initramfs/Dracut)
  * [kiwi](https://github.com/OSInside/kiwi/tree/master/dracut/modules.d)
  * [dracut-sshd](https://github.com/gsauthof/dracut-sshd)
