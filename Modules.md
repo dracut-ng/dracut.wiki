@@ -1,3 +1,7 @@
-| Module      | Description |
-| ----------- | ----------- |
-| rootfs-block| block device|
+# rootfs-block (block device)
+* root=LABEL=* 
+* root=UUID=* 
+* root=PARTUUID=* 
+* root=PARTLABEL=*)    
+* root.journaldev
+* root.skipfsck
