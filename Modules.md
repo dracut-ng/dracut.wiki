@@ -7,17 +7,17 @@
 * rd.retry
 
 # rootfs-block (block device)
-* root=/dev
-* root=LABEL 
-* root=UUID 
-* root=PARTUUID 
-* root=PARTLABEL    
+* `root=/dev`
+* `root=LABEL `
+* `root=UUID `
+* `root=PARTUUID `
+* `root=PARTLABEL    `
 
-* ro
-* rw
-* root.journaldev
-* root.skipfsck
-* rootfstype
+* `ro`
+* `rw`
+* `root.journaldev`
+* `root.skipfsck`
+* `rootfstype`
 
 # virtiofs
 * `root=<tag>`
