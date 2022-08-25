@@ -20,10 +20,10 @@
 * rootfstype
 
 # virtiofs
-* root=<tag>
+* `root=<tag>`
 
 # nfs
-* root=nfs
+* `root=nfs`
 
 # cifs
 * root=cifs
