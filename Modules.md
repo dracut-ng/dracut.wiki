@@ -18,6 +18,7 @@
 * `root.journaldev`
 * `root.skipfsck`
 * `rootfstype`
+* `rootflags`
 
 # virtiofs
 * `root=<tag>`
