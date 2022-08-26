@@ -19,6 +19,7 @@
 * `root.skipfsck`
 * `rootfstype`
 * `rootflags`
+* `rootfallback`
 
 # virtiofs
 * `root=<tag>`
