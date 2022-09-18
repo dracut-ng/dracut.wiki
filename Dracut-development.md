@@ -21,6 +21,7 @@ Dependencies for the generated initramfs:
  * [Gentoo](https://wiki.gentoo.org/wiki/Dracut)
  * [Wikipedia](https://en.wikipedia.org/wiki/Dracut_(software))
  * [DracutNotes](https://wwoods.fedorapeople.org/doc/dracut-notes.html)
+ * [Repology](https://repology.org/project/dracut)
 
 # Active committers
  * [johannbg](https://github.com/johannbg)
