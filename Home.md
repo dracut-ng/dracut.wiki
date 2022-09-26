@@ -1,8 +1,8 @@
-# Dracut
-
 Welcome to the dracut wiki!
 
 dracut is an event driven initramfs infrastructure.
+
+# Dracut
 
 dracut (the tool) is used to create an initramfs image by copying tools and files from an installed system and combining it with the dracut framework, usually found in /usr/lib/dracut/modules.d.
 
