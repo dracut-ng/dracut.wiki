@@ -57,6 +57,6 @@ Current directory should be at your local dracut directory. The following comman
 
 `$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "04,01"`
 
-Containers from dracutdevs available for testing: arch, debian, fedora, opensuse (alphabetical and not priority order).
+Containers from dracutdevs available for testing: arch, debian, fedora, gentoo, opensuse (alphabetical and not priority order).
 
-gentoo container image for testing is being worked on as https://github.com/dracutdevs/dracut/pull/1812 . For the time being you can run tests locally using the the docker.io/0gombi0/dracut:gentoo container image (tests "03" would pass).
+Tests "03" should pass on all of the containers.
