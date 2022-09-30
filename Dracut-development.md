@@ -23,11 +23,6 @@ Dependencies for the generated initramfs:
  * [DracutNotes](https://wwoods.fedorapeople.org/doc/dracut-notes.html)
  * [Repology](https://repology.org/project/dracut)
 
-# Active committers
- * [johannbg](https://github.com/johannbg)
- * [haraldh](https://github.com/haraldh)
- * [Conan-Kudo](https://github.com/Conan-Kudo)
-
 # Notable forks
  * [openSUSE](https://github.com/openSUSE/dracut)
  * [Debian](https://salsa.debian.org/debian/dracut)
