@@ -26,6 +26,7 @@ Dependencies for the generated initramfs:
 # Notable forks
  * [openSUSE](https://github.com/openSUSE/dracut)
  * [Debian](https://salsa.debian.org/debian/dracut)
+ * [Fedora](https://src.fedoraproject.org/rpms/dracut)
 
 # Projects with out-of-tree dracut modules
  * [brltty](https://github.com/brltty/brltty/tree/master/Initramfs/Dracut)
