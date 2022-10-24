@@ -10,8 +10,8 @@ See the github issue tracker for things which still need to be done and [Hacking
 # Dependencies
 Dependencies for the generated initramfs:
  * glibc or musl
- * shell (bash and/or dash), some features are only supported with bash
- * udev, forks of systemd's udev and related tools are unsupported
+ * shell (bash and/or dash). Some features are only supported with bash.
+ * udev. Forks of systemd's udev and related tools are unsupported.
  * switch_root, mount, blkid, kmod
  
 # Other wikis/docs
