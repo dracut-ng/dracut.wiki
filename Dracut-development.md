@@ -62,5 +62,5 @@ Containers from dracutdevs available for testing: arch, debian, fedora, gentoo, 
 
 Tests "03" should pass on all of the containers.
 
-Tests that are NOT included in the integration test suite (CI): "50 51 60 61 62 63 99".
+Tests that are NOT included in the integration test suite (CI): "50 51 60 61". Skipped tests: "62 63 99".
 
