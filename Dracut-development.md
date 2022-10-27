@@ -46,6 +46,7 @@ Dependencies for the generated initramfs:
  * [dracut-encryptrootfs](https://github.com/Symantec/dracut-encryptrootfs)
  * [Fedora CoreOS](https://github.com/coreos/fedora-coreos-config/tree/testing-devel/overlay.d/05core/usr/lib/dracut/modules.d)
  * [dracut-iguana](https://github.com/aaannz/dracut-iguana)
+ * [mkinitcpio-ykfde](https://github.com/eworm-de/mkinitcpio-ykfde/tree/master/dracut)
 
 # Other notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
