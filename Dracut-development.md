@@ -45,6 +45,7 @@ Dependencies for the generated initramfs:
  * [qubes-antievilmaid](https://github.com/QubesOS/qubes-antievilmaid/tree/master/90anti-evil-maid)
  * [dracut-encryptrootfs](https://github.com/Symantec/dracut-encryptrootfs)
  * [Fedora CoreOS](https://github.com/coreos/fedora-coreos-config/tree/testing-devel/overlay.d/05core/usr/lib/dracut/modules.d)
+ * [dracut-iguana](https://github.com/aaannz/dracut-iguana)
 
 # Other notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
