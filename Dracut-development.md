@@ -48,6 +48,7 @@ Dependencies for the generated initramfs:
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
  * [lorax](https://github.com/weldr/lorax)
  * [mkosi](https://github.com/systemd/mkosi)
+ * [rear](https://github.com/rear/rear)
 
 # Running tests with docker 
 
