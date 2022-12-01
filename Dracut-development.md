@@ -52,7 +52,6 @@ Dependencies for the generated initramfs:
  * [mkosi](https://github.com/systemd/mkosi)
  * [rear](https://github.com/rear/rear)
  * [calamares](https://github.com/calamares/calamares)
- * [anaconda](https://github.com/rhinstaller/anaconda)
 
 # Running tests with docker 
 
