@@ -45,7 +45,10 @@ Dependencies for the generated initramfs:
  * [dracut-ntfsloop](https://github.com/genosse-einhorn/dracut-ntfsloop)
  * [constellation](https://github.com/edgelesssys/constellation/tree/main/image/mkosi.skeleton/usr/lib/dracut/modules.d)
  * [iguana](https://github.com/aaannz/dracut-iguana)
- * [dracut-module-on-github](https://github.com/topics/dracut-module)
+
+# OSS search
+ * [dracut on Github](https://github.com/topics/dracut)
+ * [dracut-module on Github](https://github.com/topics/dracut-module)
 
 # Other notable projects using dracut
  * [livecd-tools](https://github.com/livecd-tools/livecd-tools)
