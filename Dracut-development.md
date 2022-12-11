@@ -46,6 +46,7 @@ Dependencies for the generated initramfs:
  * [constellation](https://github.com/edgelesssys/constellation/tree/main/image/mkosi.skeleton/usr/lib/dracut/modules.d)
  * [iguana](https://github.com/aaannz/dracut-iguana)
  * [kairos-io](https://github.com/kairos-io/packages/tree/main/packages/system/dracut/immutable-rootfs/30cos-immutable-rootfs)
+ * [KaOS](https://github.com/KaOSx/core/blob/master/dracut)
 
 # OSS search
  * [dracut on Github](https://github.com/topics/dracut)
