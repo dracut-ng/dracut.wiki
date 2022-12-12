@@ -42,6 +42,7 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 * Gentoo
 * Void Linux
 * KaOS
+* OpenMandriva_Lx
 
 Most other distributions have made dracut available as an optional [package](https://repology.org/project/dracut/versions) to replace the distributions default initramfs generator.
 
