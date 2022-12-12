@@ -36,6 +36,13 @@ So, dracut is named after the town [Dracut](https://www.google.com/maps/place/Dr
 
 According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dracut it is pronounced: /ˈdreɪkət/
 
+# Distributions using dracut as the default
+* Fedora
+* openSuse
+* Gentoo
+* Void Linux
+* KaOS
+
 # Communication
 [Discussions](https://github.com/dracutdevs/dracut/discussions)
 
