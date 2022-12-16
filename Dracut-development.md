@@ -44,7 +44,7 @@ Dependencies for the generated initramfs:
  * [mkinitcpio-ykfde](https://github.com/eworm-de/mkinitcpio-ykfde/tree/master/dracut)
  * [dracut-ntfsloop](https://github.com/genosse-einhorn/dracut-ntfsloop)
  * [constellation](https://github.com/edgelesssys/constellation/tree/main/image/mkosi.skeleton/usr/lib/dracut/modules.d)
- * [iguana](https://github.com/aaannz/dracut-iguana)
+ * [iguana](https://github.com/openSUSE/iguana/tree/main/dracut-iguana)
  * [kairos-io](https://github.com/kairos-io/packages/tree/main/packages/system/dracut/immutable-rootfs/30cos-immutable-rootfs)
  * [KaOS](https://github.com/KaOSx/core/blob/master/dracut)
 
