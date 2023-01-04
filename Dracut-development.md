@@ -14,10 +14,6 @@ Dependencies for the generated initramfs:
  * udev. Forks of systemd's udev and related tools are unsupported.
  * switch_root, mount, blkid, kmod 
 
-# OSS search
- * [dracut on Github](https://github.com/topics/dracut)
- * [dracut-module on Github](https://github.com/topics/dracut-module)
-
 # Running tests with docker 
 
 Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
