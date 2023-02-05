@@ -20,7 +20,7 @@ Current directory should be at your local dracut directory. The following comman
 
 `$ cd <DRACUT_SOURCE>`
 
-`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "01,03,11"`
+`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/gentoo /w/tools/test-github.sh w "01,03,11,15,16,62,98"`
 
 Containers from dracutdevs available for testing: arch, debian, fedora, gentoo, opensuse.
 
