@@ -20,11 +20,9 @@ Current directory should be at your local dracut directory. The following comman
 
 `$ cd <DRACUT_SOURCE>`
 
-`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "04,01"`
+`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "01,03,10"`
 
 Containers from dracutdevs available for testing: arch, debian, fedora, gentoo, opensuse.
-
-Tests "03" should pass on all of the containers.
 
 # Github Manual tests
 https://github.com/dracutdevs/dracut/actions/workflows/manualtest.yml
