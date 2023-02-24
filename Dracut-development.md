@@ -22,7 +22,12 @@ Current directory should be at your local dracut directory. The following comman
 
 `$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/gentoo /w/tools/test-github.sh w "01,03,11,15,16,62,98"`
 
-Containers from dracutdevs available for testing: arch, debian, fedora, gentoo, opensuse.
+# Test containers 
+ * arch - upstream regressions (e.g. systemd) usually show up here first
+ * debian - deb packages
+ * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this) 
+ * gentoo - musl, openrc
+ * opensuse 
 
 # Github Manual tests
 https://github.com/dracutdevs/dracut/actions/workflows/manualtest.yml
