@@ -21,7 +21,7 @@ Do
 
 
 Don't
-- No need to guess or assume things that are outside of the scope of a given PR under review. 
+- No need to guess or assume things that are outside of the scope of a given PR under review. The job is not to predict the future, but to consider if the PR would be useful in the next release.
 Comments like "If we allow this PR, that when will we stop including similar PRs" or "we do not want this PR because of some future plans that are not yet agreed by the project" are not specific and confusing and just invites further comments that are not in scope for the PR. **We have a process where we consider each PR review in isolation.** If the PR improves code that is currently in the upstream tree, it should be strongly considered. 
 
 - Do not consider if the PR is useful for you personally or not. Spend time understand the benefit and the cost. You are reviewing a PR that somebody spend time to prepare for the project that is over 10 years old used by millions of users with thousands of commits from about 300 contributors. **Try to make a decision based on data and not based on emotions.** If you need more data, just ask.
