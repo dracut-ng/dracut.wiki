@@ -12,7 +12,7 @@ How to give feedback and review distribution specific changes ?
 
 Most people using Dracut has some sort of preference or biast towards a specific Linux distribution. It is common for a contributor to only test a PR on one Linux distribution and not consider other distributions.
 
-**Reviewers and maintainers are expected to challenge PR's that are not distribution agonistic.** This however does not mean that distribution specific PRs are automatically rejected. The project has a long history of maintaining modules for a specific distributions, architectures, package managers and HW configurations.
+**Reviewers and maintainers are expected to challenge PR's that are not distribution agonistic.** Expect longer discussions on those PRs. This however does not mean that distribution specific PRs are automatically rejected. The project has a long history of maintaining modules for a specific distributions, architectures, package managers and HW configurations.
 
 Do
  - **Consider the benefit of the PR** even if the PR is distribution specific ! Would the PR lead to a lot more people using Dracut/dracut module or the PR just benefits a handful of people? Remind yourself during the review that **more Dracut users will lead to eventually more Dracut testing and more Dracut PRs and higher quality software for _all_ Linux distributions** - including *your* preferred distribution. This happens more often than you think and it tends to be underestimated during reviews.
