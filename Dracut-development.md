@@ -22,8 +22,7 @@ Do's
 
 Don't
 - No need to guess or assume things that are outside of the scope of a given PR under review. 
-Comments like "If we allow this PR, that when will we stop including similar PRs" are not specific and confusing and just 
-invites further comments that are not in scope for the PR. We have a process where we consider each PR review in isolation.
+Comments like "If we allow this PR, that when will we stop including similar PRs" or "we do not want this PR as I have future plans" are not specific and confusing and just invites further comments that are not in scope for the PR. We have a process where we consider each PR review in isolation.
 
 - Do not consider if the PR is useful for you personally or not. You are reviewing a PR to a project that is used by millions of users in hundreds of distributions, with thousands of commits from over a hundred contributors. Try to make a decision based on data and not based on emotions.
 
