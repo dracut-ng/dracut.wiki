@@ -7,6 +7,24 @@ See the github issue tracker for things which still need to be done and [Hacking
 # Modules
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
+# Reviews
+How to give feedback and review distribution specific changes ?
+
+Most people using Dracut has some sort of preference or biast towards a specific Linux distribution. It is common for a contributor to only test a PR on one Linux distribution and not consider other distributions.
+
+Reviewers and maintainers are expected to challenge PR's that are not distribution agonistic. This however does not mean that distribution specific PRs are automatically rejected. The project has a long history of maintaining modules for a specific distributions, architectures, package managers and HW configurations.
+
+Do's
+ - Consider the benefit of the PR even if the PR is distro specific ! Would the PR lead to more people using Dracut or a dracut module as a result of the PR? Remind yourself during the review that more Dracut users will lead to eventually more Dracut testing and more Dracut PRs and higher quality SW for _all_ Linux distributions.
+ - Consider the cost of the PR. Is the PR in an isolated dracut module that can be simply removed later if maitenance is a problem or the PR is adding changes in core components all over the place that is not easy to remove later ? Is the code from the PR covered by tests that would significantly reduce the maintenance cost ? 
+
+
+Don't
+- No need to guess or assume things that are outside of the scope of a given PR under review. 
+Comments like "If we allow this PR, that when will we stop including similar PRs" are not specific and confusing and just 
+invites further comments that are not in scope for the PR. We have a process where we consider each PR review in isolation.
+- Do not consider if the PR is useful for you personally or not. You are reviewing a PR to a project that is used by millions of users in hundreds of distributions, with thousands of commits from over a hundred contributors. Try to make a decision based on data and not based on emotions.
+
 # Dependencies
 Dependencies for the generated initramfs:
  * glibc or musl
