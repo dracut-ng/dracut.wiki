@@ -24,7 +24,7 @@ Don't
 - No need to guess or assume things that are outside of the scope of a given PR under review. 
 Comments like "If we allow this PR, that when will we stop including similar PRs" or "we do not want this PR because of some future plans that are not yet agreed by the project" are not specific and confusing and just invites further comments that are not in scope for the PR. **We have a process where we consider each PR review in isolation.**
 
-- Do not consider if the PR is useful for you personally or not, instead spend time understand the benefit and the cost. You are reviewing a PR that somebody spend time to prepare for the project that is over 10 years old used by millions of users with thousands of commits from over a hundred contributors. **Try to make a decision based on data and not based on emotions.**
+- Do not consider if the PR is useful for you personally or not. Spend time understand the benefit and the cost. You are reviewing a PR that somebody spend time to prepare for the project that is over 10 years old used by millions of users with thousands of commits from over a hundred contributors. **Try to make a decision based on data and not based on emotions.**
 
 # Dependencies
 Dependencies for the generated initramfs:
