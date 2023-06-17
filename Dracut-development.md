@@ -30,7 +30,7 @@ Comments like "If we allow this PR, that when will we stop including similar PRs
 Dependencies for the generated initramfs:
  * glibc or musl
  * shell (bash and/or dash). Some features are only supported with bash.
- * udev. Forks of systemd's udev and related tools are unsupported.
+ * udev. Forks of systemd's udev and related tools are unsupported. CI runs on v252+
  * switch_root, mount, blkid, kmod 
 
 # Running tests with docker 
