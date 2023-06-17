@@ -30,7 +30,7 @@ Comments like "If we allow this PR, that when will we stop including similar PRs
 Dependencies for the generated initramfs:
  * glibc or musl
  * shell (bash and/or dash). Some features are only supported with bash.
- * udev. Forks of systemd's udev and related tools are unsupported. CI runs on v252+
+ * udev. Forks of systemd's udev and related tools are unsupported.
  * switch_root, mount, blkid, kmod 
 
 # Running tests with docker 
@@ -47,6 +47,12 @@ Current directory should be at your local dracut directory. The following comman
  * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this) 
  * gentoo - musl, openrc
  * opensuse 
+
+# Test container versions
+ * bash - v5.1+
+ * udev, systemd - v252+
+ * glibc - v2.36+
+ * musl - v1.2.3+
 
 # Github Manual tests
 https://github.com/dracutdevs/dracut/actions/workflows/manualtest.yml
