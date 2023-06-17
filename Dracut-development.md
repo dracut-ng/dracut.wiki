@@ -48,11 +48,12 @@ Current directory should be at your local dracut directory. The following comman
  * gentoo - musl, openrc
  * opensuse 
 
-# Test container versions
+# Notable test container minimal versions
  * bash - v5.1+
  * udev, systemd - v252+
  * glibc - v2.36+
  * musl - v1.2.3+
+ * linux-kernel - v6.1+
 
 # Github Manual tests
 https://github.com/dracutdevs/dracut/actions/workflows/manualtest.yml
