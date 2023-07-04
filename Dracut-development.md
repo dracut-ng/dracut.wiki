@@ -4,6 +4,9 @@ Start by reading the [Home](https://github.com/dracutdevs/dracut/wiki).
 
 See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md) for some instructions on how to get started.
 
+Admins: [Harald Hoyer](https://github.com/haraldh), [Jóhann B. Guðmundsson](https://github.com/johannbg)
+Maintainers: [Laszlo Gombos](https://github.com/LaszloGombos), [Antonio Álvarez Feijoo](https://github.com/aafeijoo-suse), [Lukáš Nykrýn](https://github.com/lnykryn), [Thomas Blume ](https://github.com/tblume)
+
 # Modules
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
