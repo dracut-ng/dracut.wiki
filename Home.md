@@ -1,6 +1,15 @@
-Welcome to the dracut wiki!
+Welcome to the dracut wiki! Dracut is an event driven initramfs infrastructure.
 
-dracut is an event driven initramfs infrastructure.
+# Documentation
+[Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
+
+[CommandLine](https://github.com/dracutdevs/dracut/blob/master/man/dracut.cmdline.7.asc)
+
+[Configuration](https://github.com/dracutdevs/dracut/blob/master/man/dracut.conf.5.asc)
+
+[Bootup](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
+
+[Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
 
 # Dracut
 
@@ -40,17 +49,6 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 [Discussions](https://github.com/dracutdevs/dracut/discussions)
 
 [Gitter (chat)](https://gitter.im/dracutdevs/Lobby)
-
-# Documentation
-[Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
-
-[CommandLine](https://github.com/dracutdevs/dracut/blob/master/man/dracut.cmdline.7.asc)
-
-[Configuration](https://github.com/dracutdevs/dracut/blob/master/man/dracut.conf.5.asc)
-
-[Bootup](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
-
-[Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
 
 # Presentations
 [Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
