@@ -44,9 +44,11 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 # Documentation
 [Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
 
-[Bootup](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
+[CommandLine](https://github.com/dracutdevs/dracut/blob/master/man/dracut.cmdline.7.asc)
 
 [Configuration](https://github.com/dracutdevs/dracut/blob/master/man/dracut.conf.5.asc)
+
+[Bootup](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
 
 [Modules](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc)
 
