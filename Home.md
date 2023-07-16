@@ -11,7 +11,7 @@ Welcome to the dracut wiki! Dracut is an event driven initramfs infrastructure.
 ### [DRACUT.BOOTUP(7)](https://github.com/dracutdevs/dracut/blob/master/man/dracut.bootup.7.asc)
 ### [DRACUT-CATIMAGES(8)](https://github.com/dracutdevs/dracut/blob/master/man/dracut-catimages.8.asc)
 
-Dracut (the tool) is used to create an initramfs image by copying tools and files from an installed system and combining it with the dracut framework, usually found in /usr/lib/dracut/modules.d.
+The dracut (the tool) is used to create an initramfs image by copying tools and files from an installed system and combining it with the dracut framework, usually found in /usr/lib/dracut/modules.d.
 
 Unlike existing initramfs's, dracut's framework attempts at having as little as possible hard-coded into the initramfs as possible. 
 
