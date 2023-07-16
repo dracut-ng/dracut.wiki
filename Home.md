@@ -1,9 +1,9 @@
 Welcome to the dracut wiki! Dracut is an event driven initramfs infrastructure.
 
 # Documentation
-[Introducion](https://github.com/dracutdevs/dracut/blob/master/man/dracut.asc)
+[INTRODUCTION](https://github.com/dracutdevs/dracut/blob/master/man/dracut.asc)
 
-[Usage](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
+[USAGE](https://github.com/dracutdevs/dracut/blob/master/man/dracut.usage.asc)
 
 [DRACUT(8)](https://github.com/dracutdevs/dracut/blob/master/man/dracut.8.asc)
 
