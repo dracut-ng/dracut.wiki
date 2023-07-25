@@ -10,7 +10,7 @@
 | caps                 | Supports dropping capabilities before init                                         |
 | cms                  | Includes support for mounting z/VM CMS disks on s390                               |
 | convertfs            |
-| crypt                | Adds support for encrypted with LUKS filesystems                                   |
+| crypt                | Adds support for encrypted with LUKS filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
 | crypt-gpg            | Adds support [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
 | dash                 | Adds [dash](https://repology.org/project/dash-shell/)
