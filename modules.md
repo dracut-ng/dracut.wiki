@@ -1,4 +1,4 @@
-# local modules
+# local
 *  block devices
 *  shells
 *  utilities (encryption)
@@ -64,7 +64,7 @@
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
-# network modules 
+# network 
 with and without systemd in initramfs
 
 | Module                 | Description                                                                          |
@@ -85,7 +85,7 @@ with and without systemd in initramfs
 | ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
 | url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          |
 
-# systemd modules
+# systemd
 
 These modules would require including a version of systemd into initramfs.
 
@@ -129,7 +129,7 @@ These modules would require including a version of systemd into initramfs.
 | systemd-veritysetup    |
 | tpm2-tss               | Adds support for TPM2 devices                    |
 
-# systemd network modules
+# systemd network
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
@@ -138,7 +138,7 @@ These modules would require including a version of systemd into initramfs.
 | connman                | Adds [connman](https://repology.org/project/connman)
 | network-manager        | Adds [NetworkManager](https://repology.org/project/networkmanager)
 
-# s390(x) modules
+# s390(x)
 
 | Module     | Description |
 | ---------- | ----------- |
@@ -154,7 +154,7 @@ These modules would require including a version of systemd into initramfs.
 | zipl       |
 | znet       | networking
 
-# test dracut modules
+# test 
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
