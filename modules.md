@@ -64,7 +64,8 @@
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
-# network modules (with or without systemd in initramfs)
+# network modules 
+(w/wo systemd in initramfs)
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
