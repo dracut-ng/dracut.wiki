@@ -3,18 +3,18 @@
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
 | base                 | Base module with required utilities                                                |
-| bash                 | Adds [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)
-| biosdevname          | Enables BIOS network device renaming                                               |
-| btrfs                | Adds BTRFS support                                                                 |
-| busybox              | Adds [busybox](https://repology.org/project/busybox/)
-| caps                 | Supports dropping capabilities before init                                         |
-| cms                  | Includes support for mounting z/VM CMS disks on s390                               |
+| bash                 | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)
+| biosdevname          | BIOS network device renaming                                               |
+| btrfs                | BTRFS                                                                 |
+| busybox              | [busybox](https://repology.org/project/busybox/)
+| caps                 | drop capabilities before init                                         |
+| cms                  | mount z/VM CMS disks on s390                               |
 | convertfs            |
-| crypt                | Adds support for encrypted with [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
-| crypt-gpg            | Adds support [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
-| crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
-| dash                 | Adds [dash](https://repology.org/project/dash-shell/)
-| debug                | Enable debug features                                                              |
+| crypt                | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
+| crypt-gpg            | [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
+| crypt-loop           | encrypted loopback devices (symmetric key)                        |
+| dash                 | [dash](https://repology.org/project/dash-shell/)
+| debug                | debug features                                                              |
 | dm                   | device-mapper                                                      |
 | dmraid               | DMRAID arrays                                                     |
 | dmsquash-live        | SquashFS images                                               |
@@ -28,11 +28,11 @@
 | i18n                 | Includes keymaps, console fonts, etc.                                              |
 | img-lib              | Includes various tools for decompressing images                                    |
 | integrity            | Extended Verification Module                                      |
-| kernel-modules       | Includes and loads kernel modules for root filesystems and other boot-time devices |
-| kernel-modules-extra | Includes and loads extra out-of-tree kernel modules                                |
+| kernel-modules       | kernel modules for root filesystems and other boot-time devices |
+| kernel-modules-extra | extra out-of-tree kernel modules                                |
 | lvm                  | LVM devices                                                               |
 | lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
-| masterkey            | Includes masterkey that can be used to decrypt other keys                          |
+| masterkey            | masterkey that can be used to decrypt other keys                          |
 | mdraid               | mdadm arrays                                                      |
 | mksh                 | [mksh](https://repology.org/project/mksh)
 | modsign              | signing kernel modules support                                                |
@@ -55,8 +55,8 @@
 | udev-rules           | Includes udev and some basic rules                                                 |
 | uefi-lib             | Includes UEFI tools                                                                |
 | usrmount             |
-| virtfs               | Adds virtual filesystems (9p) support                                              |
-| virtiofs             | Adds virtiofs filesystems support                                                  |
+| virtfs               | virtual filesystems (9p)                                              |
+| virtiofs             | virtiofs filesystems                                                  |
 | warpclock            | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL        |
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
