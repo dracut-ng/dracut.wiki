@@ -1,8 +1,8 @@
 # local
-* shells
+* shells 
 * block devices
 * filesystems 
-* utilities (security, overlay)
+* utilities 
 
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
@@ -66,7 +66,8 @@
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
 # network 
-with and without systemd in initramfs
+* requires IP connectivity
+* works with and without systemd
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
