@@ -83,45 +83,45 @@
 
 # systemd dependent modules
 
-| Module                     | Description                                      |
-| -------------------------- | ------------------------------------------------ |
-| dracut-systemd             |
-| bluetooth            | Includes bluetooth devices support                                                 |
-| rngd                 | Starts random generator serive on early boot      
-| dbus                 | Virtual module for dbus-broker or dbus-daemon                                      |
-| dbus-broker          |
-| dbus-daemon          |
-| lvmmerge             | Merges lvm snapshots                                                               |
-| pcsc                 | Adds support for PCSC Smart cards                                                  |
-| pkcs11               | Includes PKCS#11 libraries                                                         |
-| tpm2-tss             | Adds support for TPM2 devices                                                      |
-| memstrack            | Includes memstrack for memory usage monitoring                                     |
-| squash               | Builds SquashFS initramfs                                                          |
-| fido2 |
-| systemd                    | Adds systemd as early init initialization system |
-| systemd-ac-power           |
-| systemd-ask-password       |
-| systemd-coredump           |
-| systemd-creds              |
-| systemd-hostnamed          |
-| systemd-initrd             |
-| systemd-integritysetup     |
-| systemd-journald           |
-| systemd-ldconfig           |
-| systemd-modules-load       |
-| systemd-pcrphase           |
-| systemd-portabled          |
-| systemd-pstore             |
-| systemd-repart             |
-| systemd-resolved           |
-| systemd-sysctl             |
-| systemd-sysext             |
-| systemd-sysusers           |
-| systemd-timedated          |
-| systemd-timesyncd          |
-| systemd-tmpfiles           |
-| systemd-udevd              |
-| systemd-veritysetup        |
+| Module                 | Description                                      |
+| ---------------------- | ------------------------------------------------ |
+| bluetooth              | Includes bluetooth devices support               |
+| dbus                   | Virtual module for dbus-broker or dbus-daemon    |
+| dbus-broker            |
+| dbus-daemon            |
+| dracut-systemd         |
+| fido2                  |
+| lvmmerge               | Merges lvm snapshots                             |
+| memstrack              | Includes memstrack for memory usage monitoring   |
+| pcsc                   | Adds support for PCSC Smart cards                |
+| pkcs11                 | Includes PKCS#11 libraries                       |
+| rngd                   | Starts random generator serive on early boot     |
+| squash                 | Builds SquashFS initramfs                        |
+| systemd                | Adds systemd as early init initialization system |
+| systemd-ac-power       |
+| systemd-ask-password   |
+| systemd-coredump       |
+| systemd-creds          |
+| systemd-hostnamed      |
+| systemd-initrd         |
+| systemd-integritysetup |
+| systemd-journald       |
+| systemd-ldconfig       |
+| systemd-modules-load   |
+| systemd-pcrphase       |
+| systemd-portabled      |
+| systemd-pstore         |
+| systemd-repart         |
+| systemd-resolved       |
+| systemd-sysctl         |
+| systemd-sysext         |
+| systemd-sysusers       |
+| systemd-timedated      |
+| systemd-timesyncd      |
+| systemd-tmpfiles       |
+| systemd-udevd          |
+| systemd-veritysetup    |
+| tpm2-tss               | Adds support for TPM2 devices                    |
 
 # systemd dependent network modules
 
