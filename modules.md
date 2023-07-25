@@ -50,7 +50,7 @@
 | securityfs           | Arranges for the securityfs to be mounted early                                    |
 | selinux              | Arranges for the selinux policy to be loaded                                       |
 | shutdown             | Sets up hooks to run on shutdown                                                   |
-| syslog               | Includes syslog capabilites to initramfs                                           |
+| syslog               | Includes syslog capabilites                                           |
 | terminfo             | Includes a terminfo file                                                           |
 | udev-rules           | Includes udev and some basic rules                                                 |
 | uefi-lib             | Includes UEFI tools                                                                |
