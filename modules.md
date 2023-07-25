@@ -81,7 +81,7 @@
 | nbd                    | [Network Block Device](https://docs.kernel.org/admin-guide/blockdev/nbd.html)        |
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
-| nfs                    | [NFS] (https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
+| nfs                    | [NFS](https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
 | nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
 | ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
