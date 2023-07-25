@@ -106,17 +106,17 @@ These modules would require including a version of systemd into initramfs.
 | rngd                   | Starts random generator serive on early boot     |
 | squash                 | Builds SquashFS initramfs                        |
 | systemd                | Adds systemd as early init initialization system |
-| systemd-ac-power       |
-| systemd-ask-password   |
-| systemd-coredump       |
-| systemd-creds          |
-| systemd-hostnamed      |
+| systemd-ac-power       | [systemd-ac-power](https://www.freedesktop.org/software/systemd/man/systemd-ac-power.html)
+| systemd-ask-password   | [systemd-ask-password](https://www.freedesktop.org/software/systemd/man/systemd-ask-password.html)
+| systemd-coredump       | [systemd-coredump](https://www.freedesktop.org/software/systemd/man/systemd-coredump.html)
+| systemd-creds          | [systemd-creds](https://www.freedesktop.org/software/systemd/man/systemd-creds.html)
+| systemd-hostnamed      | [systemd-hostnamed](https://www.freedesktop.org/software/systemd/man/systemd-hostnamed.html)
 | systemd-initrd         |
-| systemd-integritysetup |
-| systemd-journald       |
+| systemd-integritysetup | [systemd-integritysetup](https://www.freedesktop.org/software/systemd/man/systemd-integritysetup.html)
+| systemd-journald       | [systemd-journald](https://www.freedesktop.org/software/systemd/man/systemd-journald.html)
 | systemd-ldconfig       |
-| systemd-modules-load   |
-| systemd-pcrphase       |
+| systemd-modules-load   | [systemd-modules-load](https://www.freedesktop.org/software/systemd/man/systemd-modules-load.html)
+| systemd-pcrphase       | [systemd-pcrphase](https://www.freedesktop.org/software/systemd/man/systemd-pcrphase.html)
 | systemd-portabled      | [systemd-portabled](https://www.freedesktop.org/software/systemd/man/systemd-portabled.html)
 | systemd-pstore         | [systemd-pstore](https://www.freedesktop.org/software/systemd/man/systemd-pstore.html)
 | systemd-repart         | [systemd-repart](https://www.freedesktop.org/software/systemd/man/systemd-repart.html)
