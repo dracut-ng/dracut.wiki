@@ -32,10 +32,10 @@
 | kernel-modules-extra | extra out-of-tree kernel modules                                |
 | lvm                  | LVM devices                                                               |
 | lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
-| masterkey            | masterkey that can be used to decrypt other keys                          |
+| masterkey            | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)    |
 | mdraid               | mdadm arrays                                                      |
 | mksh                 | [mksh](https://repology.org/project/mksh)
-| modsign              | signing kernel modules support                                                |
+| modsign              | signing kernel modules, [keyutils](https://repology.org/project/keyutils/)      |
 | multipath            | multipath devices                                                 |
 | nvdimm               | non-volatile DIMM devices                                         |
 | overlayfs |[overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
