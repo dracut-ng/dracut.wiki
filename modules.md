@@ -126,3 +126,28 @@
 | systemd-networkd           |
 | connman                |
 | network-manager        |
+
+# modules for s390(x) 
+
+| Module                     | Description                                      |
+| -------------------------- | ------------------------------------------------ |
+|cms 
+|cio_ignore 
+|zipl 
+|dasd 
+|dasd_mod
+|dasd_rules 
+|dcssblk 
+|qeth_rules 
+|zfcp
+|zfcp_rules 
+|znet
+
+# test dracut modules
+
+| Module                     | Description                                      |
+| -------------------------- | ------------------------------------------------ |
+| test |               |
+| test-makeroot                |
+| test-root        |
+
