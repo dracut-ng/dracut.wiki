@@ -97,7 +97,7 @@ These modules would require including a version of systemd into initramfs.
 | dbus                   | Virtual module for dbus-broker or dbus-daemon    |
 | dbus-broker            |
 | dbus-daemon            |
-| dracut-systemd         |
+| dracut-systemd         | [INITRD_INTERFACE](https://systemd.io/INITRD_INTERFACE/)
 | fido2                  |
 | lvmmerge               | Merges lvm snapshots                             |
 | memstrack              | Includes memstrack for memory usage monitoring   |
