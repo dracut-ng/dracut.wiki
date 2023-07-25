@@ -134,19 +134,19 @@
 
 # modules for s390(x) 
 
-| Module                     | Description                                      |
-| -------------------------- | ------------------------------------------------ |
-|cms 
-|cio_ignore 
-|zipl 
-|dasd 
-|dasd_mod
-|dasd_rules 
-|dcssblk 
-|qeth_rules 
-|zfcp
-|zfcp_rules 
-|znet
+| Module     | Description |
+| ---------- | ----------- |
+| cio_ignore |
+| cms        |
+| dasd       |
+| dasd_mod   |
+| dasd_rules |
+| dcssblk    |
+| qeth_rules |
+| zfcp       | networking
+| zfcp_rules |
+| zipl       |
+| znet       | networking
 
 # test dracut modules
 
