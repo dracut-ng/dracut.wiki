@@ -10,34 +10,34 @@
 | caps                 | Supports dropping capabilities before init                                         |
 | cms                  | Includes support for mounting z/VM CMS disks on s390                               |
 | convertfs            |
-| crypt                | Adds support for encrypted with LUKS filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
+| crypt                | Adds support for encrypted with [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
 | crypt-gpg            | Adds support [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
 | dash                 | Adds [dash](https://repology.org/project/dash-shell/)
 | debug                | Enable debug features                                                              |
-| dm                   | Adds support of device-mapper                                                      |
-| dmraid               | Adds support for DMRAID arrays                                                     |
-| dmsquash-live        | Includes support for SquashFS images                                               |
+| dm                   | device-mapper                                                      |
+| dmraid               | DMRAID arrays                                                     |
+| dmsquash-live        | SquashFS images                                               |
 | dmsquash-live-autooverlay ||
-| dmsquash-live-ntfs   | Includes support for SquashFS images located in NTFS filesystems                   |
-| drm                  | Includes kernel modules that provides DRM support                                  |
-| ecryptfs             | Adds ecryptfs filesystems support                                                  |
+| dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
+| drm                  | kernel modules that provides DRM support                                  |
+| ecryptfs             | ecryptfs filesystems support                                                  |
 | fips                 | Enforces FIPS security standard regulations                                        |
-| fs-lib               | Includes filesystem tools (including fsck.* and mount)                             |
+| fs-lib               | filesystem tools (including fsck.* and mount)                             |
 | fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
 | i18n                 | Includes keymaps, console fonts, etc.                                              |
 | img-lib              | Includes various tools for decompressing images                                    |
-| integrity            | Adds support for Extended Verification Module                                      |
+| integrity            | Extended Verification Module                                      |
 | kernel-modules       | Includes and loads kernel modules for root filesystems and other boot-time devices |
 | kernel-modules-extra | Includes and loads extra out-of-tree kernel modules                                |
-| lvm                  | Supports LVM devices                                                               |
+| lvm                  | LVM devices                                                               |
 | lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
 | masterkey            | Includes masterkey that can be used to decrypt other keys                          |
-| mdraid               | Adds support for mdadm arrays                                                      |
-| mksh                 | Adds [mksh](https://repology.org/project/mksh)
-| modsign              | Adds signing kernel modules support                                                |
-| multipath            | Adds support for multipath devices                                                 |
-| nvdimm               | Adds support for non-volatile DIMM devices                                         |
+| mdraid               | mdadm arrays                                                      |
+| mksh                 | [mksh](https://repology.org/project/mksh)
+| modsign              | signing kernel modules support                                                |
+| multipath            | multipath devices                                                 |
+| nvdimm               | non-volatile DIMM devices                                         |
 | overlayfs ||
 | ppcmac ||
 | qemu ||
