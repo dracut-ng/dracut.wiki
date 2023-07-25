@@ -5,7 +5,7 @@
 | base                 | Base module with required utilities                                                |
 | bash                 | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)
 | biosdevname          | BIOS network device renaming                                               |
-| btrfs                | BTRFS                                                                 |
+| btrfs                | [btrfs](https://docs.kernel.org/filesystems/btrfs.html)                 |
 | busybox              | [busybox](https://repology.org/project/busybox/)
 | caps                 | drop capabilities before init                                         |
 | cms                  | mount z/VM CMS disks on s390                               |
@@ -21,7 +21,7 @@
 | dmsquash-live-autooverlay ||
 | dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
 | drm                  | kernel modules that provides DRM support                                  |
-| ecryptfs             | ecryptfs filesystems support                                                  |
+| ecryptfs             | [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) |
 | fips                 | Enforces FIPS security standard regulations                                        |
 | fs-lib               | filesystem tools (including fsck.* and mount)                             |
 | fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
