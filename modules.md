@@ -1,4 +1,4 @@
-# 1. local
+# local
 *  block devices
 *  shells
 *  utilities (encryption)
