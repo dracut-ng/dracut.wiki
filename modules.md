@@ -56,7 +56,7 @@
 | uefi-lib             | Includes UEFI tools                                                                |
 | usrmount             |
 | virtfs               | virtual filesystems (9p)                                              |
-| virtiofs             | virtiofs filesystems                                                  |
+| virtiofs             | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                 |
 | warpclock            | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL        |
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
