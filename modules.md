@@ -1,5 +1,5 @@
 # local modules
-*  block device
+*  block devices
 *  shells
 *  utilities (encryption)
 
