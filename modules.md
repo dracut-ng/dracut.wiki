@@ -41,6 +41,7 @@
 | overlayfs ||
 | ppcmac ||
 | qemu ||
+| lunmask                | Masks LUN devices to select only ones which required to boot                         |
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
 | rescue               | Includes various utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
@@ -71,7 +72,6 @@
 | iscsi                  | Adds support for iSCSI devices                                                       |
 | kernel-network-modules | Includes and loads kernel modules for network devices                                |
 | livenet                | Fetch live updates for SquashFS images                                               |
-| lunmask                | Masks LUN devices to select only ones which required to boot                         |
 | nbd                    | Adds support for network block device devices                                        |
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
