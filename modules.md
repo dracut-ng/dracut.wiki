@@ -33,7 +33,7 @@
 | lvmmerge | Merges lvm snapshots
 | lvmthinpool-monitor | Monitor LVM thinpool service
 | btrfs | Adds BTRFS support
-| crypt | Adds support for encrypted with [[LUKS]] filesystems
+| crypt | Adds support for encrypted with LUKS filesystems
 | dm | Adds support of device-mapper
 | dmraid | Adds support for DMRAID arrays
 | dmsquash-live-ntfs | Includes support for SquashFS images located in NTFS filesystems
@@ -43,7 +43,7 @@
 | kernel-modules-network | Includes and loads kernel modules for network devices
 | livenet | Fetch live updates for SquashFS images
 | lvm | Supports LVM devices
-| mdraid | Adds support for [[mdadm]] arrays
+| mdraid | Adds support for mdadm arrays
 | multipath | Adds support for multipath devices
 | nvdimm | Adds support for non-volatile DIMM devices
 | qemu-net | Includes network kernel modules for QEMU environment
