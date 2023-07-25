@@ -18,6 +18,7 @@
 | dm                   | Adds support of device-mapper                                                      |
 | dmraid               | Adds support for DMRAID arrays                                                     |
 | dmsquash-live        | Includes support for SquashFS images                                               |
+| dmsquash-live-autooverlay ||
 | dmsquash-live-ntfs   | Includes support for SquashFS images located in NTFS filesystems                   |
 | drm                  | Includes kernel modules that provides DRM support                                  |
 | ecryptfs             | Adds ecryptfs filesystems support                                                  |
@@ -37,6 +38,7 @@
 | modsign              | Adds signing kernel modules support                                                |
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
+| overlayfs ||
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
 | rescue               | Includes various utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
@@ -65,7 +67,7 @@
 | fcoe-uefi              | Adds support for Fibre Channel over Ethernet (FCoE) in EFI mode                      |
 | ifcfg                  | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration |
 | iscsi                  | Adds support for iSCSI devices                                                       |
-| kernel-modules-network | Includes and loads kernel modules for network devices                                |
+| kernel-network-modules | Includes and loads kernel modules for network devices                                |
 | livenet                | Fetch live updates for SquashFS images                                               |
 | lunmask                | Masks LUN devices to select only ones which required to boot                         |
 | nbd                    | Adds support for network block device devices                                        |
