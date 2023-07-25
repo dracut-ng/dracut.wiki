@@ -39,6 +39,7 @@
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
 | overlayfs ||
+| ppcmac ||
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
 | rescue               | Includes various utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
