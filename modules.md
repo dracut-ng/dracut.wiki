@@ -95,30 +95,30 @@
 
 | Module       | Description     |
 |--------------|-----------|
+| dracut-systemd
 | systemd | Adds systemd as early init initialization system
+| systemd-ac-power
+| systemd-ask-password
+| systemd-coredump
+| systemd-creds
+| systemd-hostnamed
+| systemd-initrd
+| systemd-integritysetup
+| systemd-journald
+| systemd-ldconfig
+| systemd-modules-load
+| systemd-networkd
 | systemd-network-management | Adds network management for systemd
-|systemd-ac-power
-|systemd-ask-password
-|systemd-coredump
-|systemd-creds
-|systemd-hostnamed
-|systemd-initrd
-|systemd-integritysetup
-|systemd-journald
-|systemd-ldconfig
-|systemd-modules-load
-|systemd-networkd
-|systemd-pcrphase
-|systemd-portabled
-|systemd-pstore
-|systemd-repart
-|systemd-resolved
-|systemd-sysctl
-|systemd-sysext
-|systemd-sysusers
-|systemd-timedated
-|systemd-timesyncd
-|systemd-tmpfiles
-|systemd-udevd
-|systemd-veritysetup
-|dracut-systemd
+| systemd-pcrphase
+| systemd-portabled
+| systemd-pstore
+| systemd-repart
+| systemd-resolved
+| systemd-sysctl
+| systemd-sysext
+| systemd-sysusers
+| systemd-timedated
+| systemd-timesyncd
+| systemd-tmpfiles
+| systemd-udevd
+| systemd-veritysetup
