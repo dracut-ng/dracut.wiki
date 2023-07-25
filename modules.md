@@ -4,7 +4,7 @@
 | -------------------- | ---------------------------------------------------------------------------------- |
 | base                 | Base module with required utilities                                                |
 | bash                 |
-| biosdevname          | Enables BIOS network device renaming.                                              |
+| biosdevname          | Enables BIOS network device renaming                                               |
 | btrfs                | Adds BTRFS support                                                                 |
 | busybox              |
 | caps                 | Supports dropping capabilities before init                                         |
@@ -24,7 +24,7 @@
 | ecryptfs             | Adds ecryptfs filesystems support                                                  |
 | fips                 | Enforces FIPS security standard regulations                                        |
 | fs-lib               | Includes filesystem tools (including fsck.* and mount)                             |
-| fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs.                     |
+| fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
 | i18n                 | Includes keymaps, console fonts, etc.                                              |
 | img-lib              | Includes various tools for decompressing images                                    |
 | integrity            | Adds support for Extended Verification Module                                      |
@@ -79,7 +79,7 @@
 | nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
 | ssh-client             | Includes ssh and scp clients                                                         |
-| url-lib                | Includes curl and SSL certs.                                                         |
+| url-lib                | Includes curl and SSL certs                                                          |
 
 # systemd dependent modules
 
