@@ -1,7 +1,7 @@
 # local modules
- - block device
- - shells
- - utilities (encryption)
+*  block device
+*  shells
+*  utilities (encryption)
 
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
