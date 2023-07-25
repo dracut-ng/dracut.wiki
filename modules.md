@@ -16,7 +16,7 @@
 | dbus-broker |
 | dbus-daemon |
 | rngd | Starts random generator serive on early boot
-| dbus | Virtual package for dbus-broker or dbus-daemon
+| dbus | Virtual module for dbus-broker or dbus-daemon
 | i18n | Includes keymaps, console fonts, etc.
 | convertfs |
 | drm | Includes kernel modules that provides DRM support
