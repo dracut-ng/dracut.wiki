@@ -38,7 +38,7 @@
 | modsign              | signing kernel modules support                                                |
 | multipath            | multipath devices                                                 |
 | nvdimm               | non-volatile DIMM devices                                         |
-| overlayfs ||
+| overlayfs |[overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
 | ppcmac ||
 | qemu ||
 | lunmask                | Masks LUN devices to select only ones which required to boot                         |
