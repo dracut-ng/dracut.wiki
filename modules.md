@@ -1,4 +1,7 @@
-# local dracut modules
+# local modules
+ - block device
+ - shells
+ - utilities (encryption)
 
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
