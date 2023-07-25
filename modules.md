@@ -38,6 +38,7 @@
 | modsign              | Adds signing kernel modules support                                                |
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
+| nvmf ||
 | overlayfs ||
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
