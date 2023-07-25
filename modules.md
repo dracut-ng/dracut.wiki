@@ -55,7 +55,7 @@
 | udev-rules           | Includes udev and some basic rules                                                 |
 | uefi-lib             | Includes UEFI tools                                                                |
 | usrmount             |
-| virtfs               | virtual filesystems (9p)                                              |
+| virtfs               | virtual filesystems ([9p](https://docs.kernel.org/filesystems/9p.html))                        |
 | virtiofs             | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                 |
 | warpclock            | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL        |
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
