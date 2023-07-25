@@ -1,7 +1,8 @@
 # local
-*  block devices
-*  shells
-*  utilities (encryption)
+* shells
+* block devices
+* filesystems 
+* utilities (security, overlay)
 
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
