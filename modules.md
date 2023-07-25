@@ -127,7 +127,7 @@ with and without systemd in initramfs
 | systemd-veritysetup    |
 | tpm2-tss               | Adds support for TPM2 devices                    |
 
-# systemd dependent network modules
+# systemd network modules
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
