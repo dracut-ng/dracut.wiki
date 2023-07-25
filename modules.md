@@ -6,14 +6,14 @@
 | bash                 | Adds [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)
 | biosdevname          | Enables BIOS network device renaming                                               |
 | btrfs                | Adds BTRFS support                                                                 |
-| busybox              |
+| busybox              | Adds [busybox](https://repology.org/project/busybox/)
 | caps                 | Supports dropping capabilities before init                                         |
 | cms                  | Includes support for mounting z/VM CMS disks on s390                               |
 | convertfs            |
 | crypt                | Adds support for encrypted with LUKS filesystems                                   |
 | crypt-gpg            | Adds support GPG for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
-| dash                 |
+| dash                 | Adds [dash](https://repology.org/project/dash-shell/)
 | debug                | Enable debug features                                                              |
 | dm                   | Adds support of device-mapper                                                      |
 | dmraid               | Adds support for DMRAID arrays                                                     |
@@ -34,7 +34,7 @@
 | lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
 | masterkey            | Includes masterkey that can be used to decrypt other keys                          |
 | mdraid               | Adds support for mdadm arrays                                                      |
-| mksh                 |
+| mksh                 | Adds [mksh](https://repology.org/project/mksh)
 | modsign              | Adds signing kernel modules support                                                |
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
@@ -129,8 +129,8 @@
 | -------------------------- | ------------------------------------------------ |
 | systemd-network-management | Adds network management for systemd              |
 | systemd-networkd           |
-| connman                |
-| network-manager        | Adds [networkmanager](https://repology.org/project/networkmanager)
+| connman                | Adds [connman](https://repology.org/project/connman)
+| network-manager        | Adds [NetworkManager](https://repology.org/project/networkmanager)
 
 # modules for s390(x) 
 
