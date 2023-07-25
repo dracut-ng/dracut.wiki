@@ -111,7 +111,7 @@ These modules would require including a version of systemd into initramfs.
 | systemd-coredump       | [systemd-coredump](https://www.freedesktop.org/software/systemd/man/systemd-coredump.html)
 | systemd-creds          | [systemd-creds](https://www.freedesktop.org/software/systemd/man/systemd-creds.html)
 | systemd-hostnamed      | [systemd-hostnamed](https://www.freedesktop.org/software/systemd/man/systemd-hostnamed.html)
-| systemd-initrd         |
+| systemd-initrd         | [INITRD_INTERFACE](https://systemd.io/INITRD_INTERFACE/) 
 | systemd-integritysetup | [systemd-integritysetup](https://www.freedesktop.org/software/systemd/man/systemd-integritysetup.html)
 | systemd-journald       | [systemd-journald](https://www.freedesktop.org/software/systemd/man/systemd-journald.html)
 | systemd-ldconfig       |
