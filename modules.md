@@ -1,4 +1,4 @@
-# Local dracut modules
+# local dracut modules
 
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
@@ -56,7 +56,7 @@
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
-# Network modules (with or without systemd in initramfs)
+# network modules (with or without systemd in initramfs)
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
@@ -77,7 +77,7 @@
 | ssh-client             | Includes ssh and scp clients                                                         |
 | url-lib                | Includes curl and SSL certs.                                                         |
 
-# Systemd modules
+# systemd dependent modules
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
@@ -118,7 +118,7 @@
 | systemd-udevd              |
 | systemd-veritysetup        |
 
-# Systemd network modules
+# systemd dependen network modules
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
