@@ -11,7 +11,7 @@
 | cms                  | Includes support for mounting z/VM CMS disks on s390                               |
 | convertfs            |
 | crypt                | Adds support for encrypted with LUKS filesystems                                   |
-| crypt-gpg            | Adds support GPG for crypto operations and SmartCards (may requires GPG keys)      |
+| crypt-gpg            | Adds support [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
 | dash                 | Adds [dash](https://repology.org/project/dash-shell/)
 | debug                | Enable debug features                                                              |
@@ -78,7 +78,7 @@
 | nfs                    | Adds support for [NFS](https://repology.org/project/nfs-utils)                       |
 | nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
-| ssh-client             | Includes ssh and scp clients                                                         |
+| ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
 | url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          |
 
 # systemd dependent modules
