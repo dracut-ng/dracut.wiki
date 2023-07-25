@@ -3,7 +3,7 @@
 | Module               | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
 | base                 | Base module with required utilities                                                |
-| bash                 | bash is preferred interpreter if there more of them available
+| bash                 | Adds [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)
 | biosdevname          | Enables BIOS network device renaming                                               |
 | btrfs                | Adds BTRFS support                                                                 |
 | busybox              |
