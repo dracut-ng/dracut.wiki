@@ -123,7 +123,7 @@
 | systemd-udevd              |
 | systemd-veritysetup        |
 
-# systemd dependen network modules
+# systemd dependent network modules
 
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
