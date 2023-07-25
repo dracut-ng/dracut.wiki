@@ -117,18 +117,18 @@ These modules would require including a version of systemd into initramfs.
 | systemd-ldconfig       |
 | systemd-modules-load   |
 | systemd-pcrphase       |
-| systemd-portabled      | [PORTABLE_SERVICES](https://systemd.io/PORTABLE_SERVICES/)
-| systemd-pstore         |
-| systemd-repart         |
-| systemd-resolved       |
-| systemd-sysctl         |
-| systemd-sysext         |
-| systemd-sysusers       |
-| systemd-timedated      |
-| systemd-timesyncd      |
-| systemd-tmpfiles       |
-| systemd-udevd          |
-| systemd-veritysetup    |
+| systemd-portabled      | [systemd-portabled](https://www.freedesktop.org/software/systemd/man/systemd-portabled.html)
+| systemd-pstore         | [systemd-pstore](https://www.freedesktop.org/software/systemd/man/systemd-pstore.html)
+| systemd-repart         | [systemd-repart](https://www.freedesktop.org/software/systemd/man/systemd-repart.html)
+| systemd-resolved       | [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.html)
+| systemd-sysctl         | [systemd-sysctl](https://www.freedesktop.org/software/systemd/man/systemd-sysctl.html)
+| systemd-sysext         | [systemd-sysext](https://www.freedesktop.org/software/systemd/man/systemd-sysext.html)
+| systemd-sysusers       | [systemd-sysusers](https://www.freedesktop.org/software/systemd/man/systemd-sysusers.html)
+| systemd-timedated      | [systemd-timedated](https://www.freedesktop.org/software/systemd/man/systemd-timedated.html)
+| systemd-timesyncd      | [systemd-timesyncd](https://www.freedesktop.org/software/systemd/man/systemd-timesyncd.html)
+| systemd-tmpfiles       | [systemd-tmpfiles](https://www.freedesktop.org/software/systemd/man/systemd-tmpfiles.html)
+| systemd-udevd          | [systemd-udevd](https://www.freedesktop.org/software/systemd/man/systemd-udevd.html)
+| systemd-veritysetup    | [systemd-veritysetup](https://www.freedesktop.org/software/systemd/man/systemd-veritysetup.html)
 | tpm2-tss               | Adds support for TPM2 devices                    |
 
 # systemd network
