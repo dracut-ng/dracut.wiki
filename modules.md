@@ -65,7 +65,7 @@
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
 # network modules 
-(w/wo systemd in initramfs)
+with and without systemd in initramfs
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
