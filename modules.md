@@ -95,6 +95,7 @@
 | tpm2-tss             | Adds support for TPM2 devices                                                      |
 | memstrack            | Includes memstrack for memory usage monitoring                                     |
 | squash               | Builds SquashFS initramfs                                                          |
+| fido2 |
 | systemd                    | Adds systemd as early init initialization system |
 | systemd-ac-power           |
 | systemd-ask-password       |
