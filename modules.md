@@ -27,7 +27,7 @@
 | fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
 | i18n                 | Includes keymaps, console fonts, etc.                                              |
 | img-lib              | Includes various tools for decompressing images                                    |
-| integrity            | Extended Verification Module                                      |
+| integrity            | Extended Verification Module and [ima-evm-utils](https://repology.org/project/ima-evm-utils)                                     |
 | kernel-modules       | kernel modules for root filesystems and other boot-time devices |
 | kernel-modules-extra | extra out-of-tree kernel modules                                |
 | lvm                  | LVM devices                                                               |
