@@ -38,7 +38,6 @@
 | modsign              | Adds signing kernel modules support                                                |
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
-| nvmf ||
 | overlayfs ||
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
@@ -75,7 +74,7 @@
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
 | nfs                    | Adds support for NFS                                                                 |
-| nvmef                  | Adds support for NVMe over Fabrics devices                                           |
+| nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
 | ssh-client             | Includes ssh and scp clients                                                         |
 | url-lib                | Includes curl and SSL certs.                                                         |
