@@ -75,7 +75,6 @@
 | connman |
 | network-legacy | Includes legacy networking tools support
 | network-manager |
-| network-wicked | Includes wicked support (not available in Gentoo)
 | network | Virtual module for network service providers
 | ifcfg | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration
 | url-lib | Includes curl and SSL certs.
@@ -98,3 +97,28 @@
 |--------------|-----------|
 | systemd | Adds systemd as early init initialization system
 | systemd-network-management | Adds network management for systemd
+|systemd-ac-power
+|systemd-ask-password
+|systemd-coredump
+|systemd-creds
+|systemd-hostnamed
+|systemd-initrd
+|systemd-integritysetup
+|systemd-journald
+|systemd-ldconfig
+|systemd-modules-load
+|systemd-networkd
+|systemd-pcrphase
+|systemd-portabled
+|systemd-pstore
+|systemd-repart
+|systemd-resolved
+|systemd-sysctl
+|systemd-sysext
+|systemd-sysusers
+|systemd-timedated
+|systemd-timesyncd
+|systemd-tmpfiles
+|systemd-udevd
+|systemd-veritysetup
+|dracut-systemd
