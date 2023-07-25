@@ -52,7 +52,7 @@
 | resume               | Allows initramfs to resume from low-power state                                    |
 | rootfs-block         | Arranges for the block device containing the rootfs to be mounted                  |
 | securityfs           | Arranges for the securityfs to be mounted early                                    |
-| selinux              | Arranges for the selinux policy to be loaded                                       |
+| selinux              | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy             |
 | shutdown             | Sets up hooks to run on shutdown                                                   |
 | syslog               | Includes syslog capabilites                                           |
 | terminfo             | Includes a terminfo file                                                           |
