@@ -5,19 +5,15 @@
 | base                 | Base module with required utilities                                                |
 | bash                 |
 | biosdevname          | Enables BIOS network device renaming.                                              |
-| bluetooth            | Includes bluetooth devices support                                                 |
 | btrfs                | Adds BTRFS support                                                                 |
 | busybox              |
 | caps                 | Supports dropping capabilities before init                                         |
-| cms                  | Includes support for mounting z/VM CMS disks                                       |
+| cms                  | Includes support for mounting z/VM CMS disks on s390                               |
 | convertfs            |
 | crypt                | Adds support for encrypted with LUKS filesystems                                   |
 | crypt-gpg            | Adds support GPG for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | Adds support for encrypted loopback devices (symmetric key)                        |
 | dash                 |
-| dbus                 | Virtual module for dbus-broker or dbus-daemon                                      |
-| dbus-broker          |
-| dbus-daemon          |
 | debug                | Enable debug features                                                              |
 | dm                   | Adds support of device-mapper                                                      |
 | dmraid               | Adds support for DMRAID arrays                                                     |
@@ -34,30 +30,23 @@
 | kernel-modules       | Includes and loads kernel modules for root filesystems and other boot-time devices |
 | kernel-modules-extra | Includes and loads extra out-of-tree kernel modules                                |
 | lvm                  | Supports LVM devices                                                               |
-| lvmmerge             | Merges lvm snapshots                                                               |
 | lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
 | masterkey            | Includes masterkey that can be used to decrypt other keys                          |
 | mdraid               | Adds support for mdadm arrays                                                      |
-| memstrack            | Includes memstrack for memory usage monitoring                                     |
 | mksh                 |
 | modsign              | Adds signing kernel modules support                                                |
 | multipath            | Adds support for multipath devices                                                 |
 | nvdimm               | Adds support for non-volatile DIMM devices                                         |
-| pcsc                 | Adds support for PCSC Smart cards                                                  |
-| pkcs11               | Includes PKCS#11 libraries                                                         |
 | plymouth             | Includes boot splash support via plymouth                                          |
 | pollcdrom            | Enables CD-ROM polling                                                             |
 | rescue               | Includes various utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
 | resume               | Allows initramfs to resume from low-power state                                    |
-| rngd                 | Starts random generator serive on early boot                                       |
 | rootfs-block         | Arranges for the block device containing the rootfs to be mounted                  |
 | securityfs           | Arranges for the securityfs to be mounted early                                    |
 | selinux              | Arranges for the selinux policy to be loaded                                       |
 | shutdown             | Sets up hooks to run on shutdown                                                   |
-| squash               | Builds SquashFS initramfs                                                          |
 | syslog               | Includes syslog capabilites to initramfs                                           |
 | terminfo             | Includes a terminfo file                                                           |
-| tpm2-tss             | Adds support for TPM2 devices                                                      |
 | udev-rules           | Includes udev and some basic rules                                                 |
 | uefi-lib             | Includes UEFI tools                                                                |
 | usrmount             |
@@ -67,13 +56,11 @@
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
 | watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
 
-
-# Network modules
+# Network modules (with or without systemd in initramfs)
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
 | cifs                   | Adds CIFS filesystem support                                                         |
-| connman                |
 | fcoe                   | Adds support for Fibre Channel over Ethernet (FCoE)                                  |
 | fcoe-uefi              | Adds support for Fibre Channel over Ethernet (FCoE) in EFI mode                      |
 | ifcfg                  | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration |
@@ -84,7 +71,6 @@
 | nbd                    | Adds support for network block device devices                                        |
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
-| network-manager        |
 | nfs                    | Adds support for NFS                                                                 |
 | nvmef                  | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
@@ -96,6 +82,17 @@
 | Module                     | Description                                      |
 | -------------------------- | ------------------------------------------------ |
 | dracut-systemd             |
+| bluetooth            | Includes bluetooth devices support                                                 |
+| rngd                 | Starts random generator serive on early boot      
+| dbus                 | Virtual module for dbus-broker or dbus-daemon                                      |
+| dbus-broker          |
+| dbus-daemon          |
+| lvmmerge             | Merges lvm snapshots                                                               |
+| pcsc                 | Adds support for PCSC Smart cards                                                  |
+| pkcs11               | Includes PKCS#11 libraries                                                         |
+| tpm2-tss             | Adds support for TPM2 devices                                                      |
+| memstrack            | Includes memstrack for memory usage monitoring                                     |
+| squash               | Builds SquashFS initramfs                                                          |
 | systemd                    | Adds systemd as early init initialization system |
 | systemd-ac-power           |
 | systemd-ask-password       |
@@ -107,8 +104,6 @@
 | systemd-journald           |
 | systemd-ldconfig           |
 | systemd-modules-load       |
-| systemd-network-management | Adds network management for systemd              |
-| systemd-networkd           |
 | systemd-pcrphase           |
 | systemd-portabled          |
 | systemd-pstore             |
@@ -122,3 +117,12 @@
 | systemd-tmpfiles           |
 | systemd-udevd              |
 | systemd-veritysetup        |
+
+# Systemd network modules
+
+| Module                     | Description                                      |
+| -------------------------- | ------------------------------------------------ |
+| systemd-network-management | Adds network management for systemd              |
+| systemd-networkd           |
+| connman                |
+| network-manager        |
