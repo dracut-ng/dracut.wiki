@@ -71,7 +71,7 @@
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
-| cifs                   | [CIFS](https://docs.kernel.org/admin-guide/cifs/index.html)                          |
+| cifs                   | [CIFS](https://docs.kernel.org/admin-guide/cifs/index.html), [cifs-utils](https://repology.org/project/cifs-utils)|
 | fcoe                   | Adds support for Fibre Channel over Ethernet (FCoE)                                  |
 | fcoe-uefi              | Adds support for Fibre Channel over Ethernet (FCoE) in EFI mode                      |
 | ifcfg                  | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration |
