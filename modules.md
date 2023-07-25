@@ -75,11 +75,11 @@
 | nbd                    | Adds support for network block device devices                                        |
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
-| nfs                    | Adds support for NFS                                                                 |
+| nfs                    | Adds support for [NFS](https://repology.org/project/nfs-utils)                       |
 | nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
 | ssh-client             | Includes ssh and scp clients                                                         |
-| url-lib                | Includes curl and SSL certs                                                          |
+| url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          |
 
 # systemd dependent modules
 
