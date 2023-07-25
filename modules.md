@@ -117,7 +117,7 @@ These modules would require including a version of systemd into initramfs.
 | systemd-ldconfig       |
 | systemd-modules-load   |
 | systemd-pcrphase       |
-| systemd-portabled      |
+| systemd-portabled      | [PORTABLE_SERVICES](https://systemd.io/PORTABLE_SERVICES/)
 | systemd-pstore         |
 | systemd-repart         |
 | systemd-resolved       |
