@@ -136,7 +136,7 @@ with and without systemd in initramfs
 | connman                | Adds [connman](https://repology.org/project/connman)
 | network-manager        | Adds [NetworkManager](https://repology.org/project/networkmanager)
 
-# modules for s390(x) 
+# s390(x) modules
 
 | Module     | Description |
 | ---------- | ----------- |
