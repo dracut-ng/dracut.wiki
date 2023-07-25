@@ -85,7 +85,9 @@ with and without systemd in initramfs
 | ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
 | url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          |
 
-# systemd dependent modules
+# systemd modules
+
+These modules would require including a version of systemd into initramfs.
 
 | Module                 | Description                                      |
 | ---------------------- | ------------------------------------------------ |
