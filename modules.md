@@ -130,7 +130,7 @@
 | systemd-network-management | Adds network management for systemd              |
 | systemd-networkd           |
 | connman                |
-| network-manager        |
+| network-manager        | Adds [networkmanager](https://repology.org/project/networkmanager)
 
 # modules for s390(x) 
 
