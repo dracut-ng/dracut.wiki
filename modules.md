@@ -21,7 +21,7 @@
 | dm                   | device-mapper                                                      |
 | dmraid               | DMRAID arrays                                                     |
 | dmsquash-live        | SquashFS images                                               |
-| dmsquash-live-autooverlay ||
+| dmsquash-live-autooverlay |creates a partition for overlayfs usage in the free space on the root filesystem's parent block device|
 | dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
 | drm                  | kernel modules that provides DRM support                                  |
 | ecryptfs             | [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) |
