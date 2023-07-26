@@ -41,16 +41,16 @@
 | modsign              | signing kernel modules, [keyutils](https://repology.org/project/keyutils/)      |
 | multipath            | multipath devices                                                 |
 | nvdimm               | non-volatile DIMM devices                                         |
-| overlayfs |[overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
-| ppcmac ||
-| qemu ||
-| lunmask                | Masks LUN devices to select only ones which required to boot                         |
-| plymouth             | Includes boot splash support via plymouth                                          |
-| pollcdrom            | Enables CD-ROM polling                                                             |
-| rescue               | Includes various utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
+| overlayfs            | [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
+| ppcmac               | thermal for PowerPC   |
+| qemu                 | kernel modules to boot inside qemu |
+| lunmask              | Masks LUN devices to select only ones which required to boot                         |
+| plymouth             | boot splash via plymouth                                          |
+| pollcdrom            | CD-ROM polling                                                             |
+| rescue               | utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
 | resume               | Allows initramfs to resume from low-power state                                    |
-| rootfs-block         | Arranges for the block device containing the rootfs to be mounted                  |
-| securityfs           | Arranges for the securityfs to be mounted early                                    |
+| rootfs-block         | mount block device as rootfs                  |
+| securityfs           | mount securityfs early                                    |
 | selinux              | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy             |
 | shutdown             | Sets up hooks to run on shutdown                                                   |
 | syslog               | Includes syslog capabilites                                           |
@@ -62,7 +62,7 @@
 | virtiofs             | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                 |
 | warpclock            | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL        |
 | watchdog             | Includes watchdog devices management; works only if systemd not in use             |
-| watchdog-modules     | Includes watchdog kernel modules to be loaded early in booting                     |
+| watchdog-modules     | kernel modules for watchdog loaded early in booting                     |
 
 # network 
 * requires IP connectivity
