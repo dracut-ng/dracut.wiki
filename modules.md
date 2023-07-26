@@ -12,8 +12,7 @@
 | btrfs                | [btrfs](https://docs.kernel.org/filesystems/btrfs.html)                 |
 | busybox              | [busybox](https://repology.org/project/busybox/)
 | caps                 | drop capabilities before init                                         |
-| cms                  | mount z/VM CMS disks on s390                               |
-| convertfs            |
+| convertfs            | Merges / into /usr on next boot
 | crypt                | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
 | crypt-gpg            | [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
 | crypt-loop           | encrypted loopback devices (symmetric key)                        |
@@ -145,7 +144,7 @@ These modules would require including a version of systemd into initramfs.
 | Module     | Description |
 | ---------- | ----------- |
 | cio_ignore |
-| cms        |
+| cms        | mount z/VM CMS disks on s390  
 | dasd       |
 | dasd_mod   |
 | dasd_rules |
