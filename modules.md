@@ -38,7 +38,7 @@
 | masterkey            | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)    |
 | mdraid               | mdadm arrays                                                      |
 | mksh                 | [mksh](https://repology.org/project/mksh)
-| modsign              | signing kernel modules, [keyutils](https://repology.org/project/keyutils/)      |
+| modsign              | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)      |
 | multipath            | multipath devices                                                 |
 | nvdimm               | non-volatile DIMM devices                                         |
 | overlayfs            | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
