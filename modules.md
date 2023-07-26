@@ -24,7 +24,7 @@
 | dmsquash-live-autooverlay |creates a partition for overlayfs usage in the free space on the root filesystem's parent block device|
 | dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
 | drm                  | kernel modules that provides DRM support                                  |
-| ecryptfs             | [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) |
+| ecryptfs             | kernel module for [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) |
 | fips                 | Enforces FIPS security standard regulations                                        |
 | fs-lib               | filesystem tools (including fsck.* and mount)                             |
 | fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
@@ -41,7 +41,7 @@
 | modsign              | signing kernel modules, [keyutils](https://repology.org/project/keyutils/)      |
 | multipath            | multipath devices                                                 |
 | nvdimm               | non-volatile DIMM devices                                         |
-| overlayfs            | [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
+| overlayfs            | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)|
 | ppcmac               | thermal for PowerPC   |
 | qemu                 | kernel modules to boot inside qemu |
 | lunmask              | Masks LUN devices to select only ones which required to boot                         |
@@ -80,7 +80,7 @@
 | nbd                    | kernel module for [Network Block Device](https://docs.kernel.org/admin-guide/blockdev/nbd.html), [nbd](https://repology.org/project/nbd)|
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
-| nfs                    | [NFS](https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
+| nfs                    | kernel module for [NFS](https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
 | nvmf                   | Adds support for NVMe over Fabrics devices                                           |
 | qemu-net               | Includes network kernel modules for QEMU environment                                 |
 | ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
