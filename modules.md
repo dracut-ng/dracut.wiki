@@ -23,7 +23,7 @@
 | dmsquash-live        | SquashFS images                                               |
 | dmsquash-live-autooverlay |creates a partition for overlayfs usage in the free space on the root filesystem's parent block device|
 | dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
-| drm                  | kernel modules that provides DRM support                                  |
+| drm                  | kernel modules for [DRM](https://docs.kernel.org/gpu/introduction.html)                                  |
 | ecryptfs             | kernel module for [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) |
 | fips                 | Enforces FIPS security standard regulations                                        |
 | fs-lib               | filesystem tools (including fsck.* and mount)                             |
