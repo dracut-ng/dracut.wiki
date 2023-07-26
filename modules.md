@@ -77,7 +77,7 @@
 | iscsi                  | Adds support for iSCSI devices                                                       |
 | kernel-network-modules | Includes and loads kernel modules for network devices                                |
 | livenet                | Fetch live updates for SquashFS images                                               |
-| nbd                    | [Network Block Device](https://docs.kernel.org/admin-guide/blockdev/nbd.html)        |
+| nbd                    | kernel module for [Network Block Device](https://docs.kernel.org/admin-guide/blockdev/nbd.html), [nbd](https://repology.org/project/nbd)|
 | network                | Virtual module for network service providers                                         |
 | network-legacy         | Includes legacy networking tools support                                             |
 | nfs                    | [NFS](https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
