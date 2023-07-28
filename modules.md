@@ -5,6 +5,7 @@
 * device (kernel module and corresponding user space utilities for a device)
 * kernel (only kernel modules, no user space utilities)
 * utils (no kernel module, just some user space utilities)
+* meta
  
 
 # local
