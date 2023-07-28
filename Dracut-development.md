@@ -11,6 +11,18 @@ Maintainers: [Laszlo Gombos](https://github.com/LaszloGombos), [Antonio Álvarez
 # Modules
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
 
+# Compatibility
+
+Expect compatibility preserved for
+ - documented dracut command line options
+ - documented kernel command line options
+ - documented dracut module names
+ - documented dracut module interface
+
+Do not expect compatibility preserved for
+ - undocumented filenames and function names for dracut module implementations
+ - very old dependent binary versions (including udev and systemd)
+
 # Reviews
 How to give feedback and review distribution specific changes ?
 
