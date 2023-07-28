@@ -14,14 +14,16 @@ Maintainers: [Laszlo Gombos](https://github.com/LaszloGombos), [Antonio Álvarez
 # Compatibility
 
 Expect compatibility preserved for
- - documented dracut command line options
- - documented kernel command line options
- - documented dracut module names
- - documented dracut module interface
+ - [documented](https://github.com/dracutdevs/dracut/blob/master/man/dracut.8.asc) dracut command line options
+ - [documented](https://github.com/dracutdevs/dracut/blob/master/man/dracut.cmdline.7.asc) kernel command line options
+ - [documented](https://github.com/dracutdevs/dracut/wiki/modules) dracut module names
+ - [documented](https://github.com/dracutdevs/dracut/blob/master/man/dracut.modules.7.asc) dracut module interface
 
 Do not expect compatibility preserved for
  - undocumented filenames and function names for dracut module implementations
  - very old dependent binary versions (including udev and systemd)
+
+Changes impacting compatibility will are explained in commit messages and in [NEWS.md](https://github.com/dracutdevs/dracut/blob/master/NEWS.md). 
 
 # Reviews
 How to give feedback and review distribution specific changes ?
