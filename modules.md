@@ -3,7 +3,8 @@
 * library (typically included by other dracut modules as a dependency and not directly)
 * filesystems (kernel module and corresponding user space utilities)
 * kernel (only kernel modules, no user space utilities)
-* utilities  (no kernel module, just some user space utilities)
+* utils (no kernel module, just some user space utilities)
+ 
 
 # local
 
@@ -11,12 +12,12 @@
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | base                      | Base module with required utilities                                                                                                           | library    |
 | bash                      | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)                                     | shell      |
-| biosdevname               | BIOS network device renaming                                                                                                                  |
+| biosdevname               | BIOS network device renaming                                                                                                                  | utils
 | btrfs                     | [btrfs](https://docs.kernel.org/filesystems/btrfs.html)                                                                                       | filesystem |
 | busybox                   | [busybox](https://repology.org/project/busybox/)                                                                                              | shell      |
 | caps                      | drop capabilities before init                                                                                                                 |
 | convertfs                 | Merges / into /usr on next boot                                                                                                               |
-| crypt                     | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup) |
+| crypt                     | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup) | filesystem
 | crypt-gpg                 | [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)                                        |
 | crypt-loop                | encrypted loopback devices (symmetric key)                                                                                                    |
 | dash                      | [dash](https://repology.org/project/dash-shell/)                                                                                              | shell      |
@@ -46,18 +47,18 @@
 | nvdimm                    | non-volatile DIMM devices                                                                                                                     |
 | overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
 | ppcmac                    | thermal for PowerPC                                                                                                                           |
-| qemu                      | kernel modules to boot inside qemu                                                                                                            |
+| qemu                      | kernel modules to boot inside qemu                                                                                                            | kernel
 | lunmask                   | Masks LUN devices to select only ones which required to boot                                                                                  |
-| plymouth                  | boot splash via plymouth                                                                                                                      |
+| plymouth                  | boot splash via plymouth                                                                                                                      | utils
 | pollcdrom                 | CD-ROM polling                                                                                                                                |
-| rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     |
+| rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     | utils
 | resume                    | Allows initramfs to resume from low-power state                                                                                               |
 | rootfs-block              | mount block device as rootfs                                                                                                                  | filesystem
 | securityfs                | mount securityfs early                                                                                                                        | filesystem |
 | selinux                   | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy                                                                        |
 | shutdown                  | Sets up hooks to run on shutdown                                                                                                              |
-| syslog                    | Includes syslog capabilites                                                                                                                   |
-| terminfo                  | Includes a terminfo file                                                                                                                      |
+| syslog                    | Includes syslog capabilites                                                                                                                   | utils
+| terminfo                  | Includes a terminfo file                                                                                                                      | utils
 | udev-rules                | Includes udev and some basic rules                                                                                                            |
 | uefi-lib                  | Includes UEFI tools                                                                                                                           |
 | usrmount                  |
@@ -65,7 +66,7 @@
 | virtiofs                  | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                                                 | filesystem |
 | warpclock                 | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL                                                                   |
 | watchdog                  | Includes watchdog devices management; works only if systemd not in use                                                                        |
-| watchdog-modules          | kernel modules for watchdog loaded early in booting                                                                                           |
+| watchdog-modules          | kernel modules for watchdog loaded early in booting                                                                                           | kernel
 
 # network 
 * requires IP connectivity
