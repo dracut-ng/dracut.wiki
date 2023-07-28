@@ -4,65 +4,65 @@
 * filesystems 
 * utilities 
 
-| Module               | Description                                                                        | Type |
-| -------------------- | ---------------------------------------------------------------------------------- | |
-| base                 | Base module with required utilities                                                | library
-| bash                 | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available) | shell
-| biosdevname          | BIOS network device renaming                                               |
-| btrfs                | [btrfs](https://docs.kernel.org/filesystems/btrfs.html)                 | filesystem
-| busybox              | [busybox](https://repology.org/project/busybox/) | shell
-| caps                 | drop capabilities before init                                         |
-| convertfs            | Merges / into /usr on next boot
-| crypt                | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup)                                  |
-| crypt-gpg            | [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)      |
-| crypt-loop           | encrypted loopback devices (symmetric key)                        |
-| dash                 | [dash](https://repology.org/project/dash-shell/) | shell
-| debug                | debug features                                                              |
-| dm                   | device-mapper                                                      | library
-| dmraid               | DMRAID arrays                                                     |
-| dmsquash-live        | SquashFS images                                               |
-| dmsquash-live-autooverlay |creates a partition for overlayfs usage in the free space on the root filesystem's parent block device|
-| dmsquash-live-ntfs   | SquashFS images located in NTFS filesystems                   |
-| drm                  | kernel modules for [DRM](https://docs.kernel.org/gpu/introduction.html) (complex graphics devices) |
-| ecryptfs             | kernel module for [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) (stacked cryptographic filesystem) | filesystem
-| fips                 | Enforces FIPS security standard regulations                                        |
-| fs-lib               | filesystem tools (including fsck.* and mount)                             | library
-| fstab-sys            | Arranges for arbitrary partitions to be mounted before rootfs                      |
-| i18n                 | Includes keymaps, console fonts, etc.                                              |
-| img-lib              | Includes various tools for decompressing images                                    | library
-| integrity            | Extended Verification Module and [ima-evm-utils](https://repology.org/project/ima-evm-utils)    |
-| kernel-modules       | kernel modules for root filesystems and other boot-time devices |
-| kernel-modules-extra | extra out-of-tree kernel modules                                |
-| lvm                  | LVM devices                                                               |
-| lvmthinpool-monitor  | Monitor LVM thinpool service                                                       |
-| masterkey            | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)    |
-| mdraid               | mdadm arrays                                                      |
-| mksh                 | [mksh](https://repology.org/project/mksh) | shell
-| modsign              | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)      |
-| multipath            | multipath devices                                                 |
-| nvdimm               | non-volatile DIMM devices                                         |
-| overlayfs            | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)| filesystem
-| ppcmac               | thermal for PowerPC   |
-| qemu                 | kernel modules to boot inside qemu |
-| lunmask              | Masks LUN devices to select only ones which required to boot                         |
-| plymouth             | boot splash via plymouth                                          |
-| pollcdrom            | CD-ROM polling                                                             |
-| rescue               | utilities for rescue mode (such as ping, ssh, vi, fsck.*)         |
-| resume               | Allows initramfs to resume from low-power state                                    |
-| rootfs-block         | mount block device as rootfs                  |
-| securityfs           | mount securityfs early                                    | filesystem
-| selinux              | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy             |
-| shutdown             | Sets up hooks to run on shutdown                                                   |
-| syslog               | Includes syslog capabilites                                           |
-| terminfo             | Includes a terminfo file                                                           |
-| udev-rules           | Includes udev and some basic rules                                                 |
-| uefi-lib             | Includes UEFI tools                                                                |
-| usrmount             |
-| virtfs               | virtual filesystems ([9p](https://docs.kernel.org/filesystems/9p.html))                        | filesystem
-| virtiofs             | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                 | filesystem
-| warpclock            | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL        |
-| watchdog             | Includes watchdog devices management; works only if systemd not in use             |
-| watchdog-modules     | kernel modules for watchdog loaded early in booting                     |
+| Module                    | Description                                                                                                                                   | Type       |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| base                      | Base module with required utilities                                                                                                           | library    |
+| bash                      | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available)                                     | shell      |
+| biosdevname               | BIOS network device renaming                                                                                                                  |
+| btrfs                     | [btrfs](https://docs.kernel.org/filesystems/btrfs.html)                                                                                       | filesystem |
+| busybox                   | [busybox](https://repology.org/project/busybox/)                                                                                              | shell      |
+| caps                      | drop capabilities before init                                                                                                                 |
+| convertfs                 | Merges / into /usr on next boot                                                                                                               |
+| crypt                     | encrypted [LUKS](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup) filesystems and [cryptsetup](https://repology.org/project/cryptsetup) |
+| crypt-gpg                 | [GPG](https://repology.org/project/gnupg) for crypto operations and SmartCards (may requires GPG keys)                                        |
+| crypt-loop                | encrypted loopback devices (symmetric key)                                                                                                    |
+| dash                      | [dash](https://repology.org/project/dash-shell/)                                                                                              | shell      |
+| debug                     | debug features                                                                                                                                |
+| dm                        | device-mapper                                                                                                                                 | library    |
+| dmraid                    | DMRAID arrays                                                                                                                                 |
+| dmsquash-live             | SquashFS images                                                                                                                               |
+| dmsquash-live-autooverlay | creates a partition for overlayfs usage in the free space on the root filesystem's parent block device                                        |
+| dmsquash-live-ntfs        | SquashFS images located in NTFS filesystems                                                                                                   |
+| drm                       | kernel modules for [DRM](https://docs.kernel.org/gpu/introduction.html) (complex graphics devices)                                            |
+| ecryptfs                  | kernel module for [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) (stacked cryptographic filesystem)                            | filesystem |
+| fips                      | Enforces FIPS security standard regulations                                                                                                   |
+| fs-lib                    | filesystem tools (including fsck.* and mount)                                                                                                 | library    |
+| fstab-sys                 | Arranges for arbitrary partitions to be mounted before rootfs                                                                                 |
+| i18n                      | Includes keymaps, console fonts, etc.                                                                                                         |
+| img-lib                   | Includes various tools for decompressing images                                                                                               | library    |
+| integrity                 | Extended Verification Module and [ima-evm-utils](https://repology.org/project/ima-evm-utils)                                                  |
+| kernel-modules            | kernel modules for root filesystems and other boot-time devices                                                                               |
+| kernel-modules-extra      | extra out-of-tree kernel modules                                                                                                              |
+| lvm                       | LVM devices                                                                                                                                   |
+| lvmthinpool-monitor       | Monitor LVM thinpool service                                                                                                                  |
+| masterkey                 | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)                                       |
+| mdraid                    | mdadm arrays                                                                                                                                  |
+| mksh                      | [mksh](https://repology.org/project/mksh)                                                                                                     | shell      |
+| modsign                   | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
+| multipath                 | multipath devices                                                                                                                             |
+| nvdimm                    | non-volatile DIMM devices                                                                                                                     |
+| overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
+| ppcmac                    | thermal for PowerPC                                                                                                                           |
+| qemu                      | kernel modules to boot inside qemu                                                                                                            |
+| lunmask                   | Masks LUN devices to select only ones which required to boot                                                                                  |
+| plymouth                  | boot splash via plymouth                                                                                                                      |
+| pollcdrom                 | CD-ROM polling                                                                                                                                |
+| rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     |
+| resume                    | Allows initramfs to resume from low-power state                                                                                               |
+| rootfs-block              | mount block device as rootfs                                                                                                                  |
+| securityfs                | mount securityfs early                                                                                                                        | filesystem |
+| selinux                   | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy                                                                        |
+| shutdown                  | Sets up hooks to run on shutdown                                                                                                              |
+| syslog                    | Includes syslog capabilites                                                                                                                   |
+| terminfo                  | Includes a terminfo file                                                                                                                      |
+| udev-rules                | Includes udev and some basic rules                                                                                                            |
+| uefi-lib                  | Includes UEFI tools                                                                                                                           |
+| usrmount                  |
+| virtfs                    | virtual filesystems ([9p](https://docs.kernel.org/filesystems/9p.html))                                                                       | filesystem |
+| virtiofs                  | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                                                 | filesystem |
+| warpclock                 | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL                                                                   |
+| watchdog                  | Includes watchdog devices management; works only if systemd not in use                                                                        |
+| watchdog-modules          | kernel modules for watchdog loaded early in booting                                                                                           |
 
 # network 
 * requires IP connectivity
