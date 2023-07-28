@@ -23,7 +23,7 @@ Do not expect compatibility preserved for
  - undocumented filenames and function names for dracut module implementations
  - very old dependent binary versions (including udev and systemd)
 
-Changes impacting compatibility will are explained in commit messages and in [NEWS.md](https://github.com/dracutdevs/dracut/blob/master/NEWS.md). 
+Changes impacting compatibility will are explained in commit messages and in [NEWS.md](https://github.com/dracutdevs/dracut/blob/master/NEWS.md). When possible dracut will follow a deprication process, whereby for one releases (and one releases only) dracut will preserve compatibility to allow for migration (example: https://github.com/dracutdevs/dracut/pull/2104)
 
 # Reviews
 How to give feedback and review distribution specific changes ?
