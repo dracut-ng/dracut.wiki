@@ -2,6 +2,7 @@
 * shells 
 * library (typically included by other dracut modules as a dependency and not directly)
 * filesystems (kernel module and corresponding user space utilities)
+* kernel (only kernel modules, no user space utilities)
 * utilities  (no kernel module, just some user space utilities)
 
 # local
@@ -25,7 +26,7 @@
 | dmsquash-live             | SquashFS images                                                                                                                               |
 | dmsquash-live-autooverlay | creates a partition for overlayfs usage in the free space on the root filesystem's parent block device                                        |
 | dmsquash-live-ntfs        | SquashFS images located in NTFS filesystems                                                                                                   |
-| drm                       | kernel modules for [DRM](https://docs.kernel.org/gpu/introduction.html) (complex graphics devices)                                            |
+| drm                       | kernel modules for [DRM](https://docs.kernel.org/gpu/introduction.html) (complex graphics devices)                                            | kernel
 | ecryptfs                  | kernel module for [ecryptfs](https://docs.kernel.org/filesystems/ecryptfs.html) (stacked cryptographic filesystem)                            | filesystem |
 | fips                      | Enforces FIPS security standard regulations                                                                                                   |
 | fs-lib                    | filesystem tools (including fsck.* and mount)                                                                                                 | library    |
@@ -33,8 +34,8 @@
 | i18n                      | Includes keymaps, console fonts, etc.                                                                                                         |
 | img-lib                   | Includes various tools for decompressing images                                                                                               | library    |
 | integrity                 | Extended Verification Module and [ima-evm-utils](https://repology.org/project/ima-evm-utils)                                                  |
-| kernel-modules            | kernel modules for root filesystems and other boot-time devices                                                                               |
-| kernel-modules-extra      | extra out-of-tree kernel modules                                                                                                              |
+| kernel-modules            | kernel modules for root filesystems and other boot-time devices                                                                               | kernel
+| kernel-modules-extra      | extra out-of-tree kernel modules                                                                                                              | kernel
 | lvm                       | LVM devices                                                                                                                                   |
 | lvmthinpool-monitor       | Monitor LVM thinpool service                                                                                                                  |
 | masterkey                 | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)                                       |
@@ -51,7 +52,7 @@
 | pollcdrom                 | CD-ROM polling                                                                                                                                |
 | rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     |
 | resume                    | Allows initramfs to resume from low-power state                                                                                               |
-| rootfs-block              | mount block device as rootfs                                                                                                                  |
+| rootfs-block              | mount block device as rootfs                                                                                                                  | filesystem
 | securityfs                | mount securityfs early                                                                                                                        | filesystem |
 | selinux                   | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy                                                                        |
 | shutdown                  | Sets up hooks to run on shutdown                                                                                                              |
