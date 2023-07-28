@@ -55,7 +55,7 @@
 | pollcdrom                 | CD-ROM polling                                                                                                                                |
 | rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     | utils
 | resume                    | Allows initramfs to resume from low-power state                                                                                               |
-| rootfs-block              | mount block device as rootfs                                                                                                                  | filesystem
+| rootfs-block              | mount block device as rootfs                                                                                                                  | device
 | securityfs                | mount securityfs early                                                                                                                        | filesystem |
 | selinux                   | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy                                                                        |
 | shutdown                  | Sets up hooks to run on shutdown                                                                                                              |
