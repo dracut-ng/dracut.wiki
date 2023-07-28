@@ -4,8 +4,8 @@
 * filesystems 
 * utilities 
 
-| Module               | Description                                                                        | Type
-| -------------------- | ---------------------------------------------------------------------------------- |
+| Module               | Description                                                                        | Type |
+| -------------------- | ---------------------------------------------------------------------------------- | |
 | base                 | Base module with required utilities                                                | library
 | bash                 | [bash](https://repology.org/project/bash) (bash is preferred interpreter if there more of them available) | shell
 | biosdevname          | BIOS network device renaming                                               |
