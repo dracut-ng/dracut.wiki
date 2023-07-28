@@ -1,7 +1,8 @@
 # Dracut module types/categories
 * shells 
 * library (typically included by other dracut modules as a dependency and not directly)
-* filesystems (kernel module and corresponding user space utilities)
+* filesystems (kernel module and corresponding user space utilities for a filesystem)
+* device (kernel module and corresponding user space utilities for a device)
 * kernel (only kernel modules, no user space utilities)
 * utils (no kernel module, just some user space utilities)
  
@@ -40,13 +41,13 @@
 | lvm                       | LVM devices                                                                                                                                   |
 | lvmthinpool-monitor       | Monitor LVM thinpool service                                                                                                                  |
 | masterkey                 | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)                                       |
-| mdraid                    | mdadm arrays                                                                                                                                  |
+| mdraid                    | mdadm arrays                                                                                                                                  | device
 | mksh                      | [mksh](https://repology.org/project/mksh)                                                                                                     | shell      |
 | modsign                   | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
-| multipath                 | multipath devices                                                                                                                             |
-| nvdimm                    | non-volatile DIMM devices                                                                                                                     |
+| multipath                 | multipath devices                                                                                                                             | device
+| nvdimm                    | non-volatile DIMM devices                                                                                                                     | device
 | overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
-| ppcmac                    | thermal for PowerPC                                                                                                                           |
+| ppcmac                    | thermal for PowerPC                                                                                                                           | device
 | qemu                      | kernel modules to boot inside qemu                                                                                                            | kernel
 | lunmask                   | Masks LUN devices to select only ones which required to boot                                                                                  |
 | plymouth                  | boot splash via plymouth                                                                                                                      | utils
