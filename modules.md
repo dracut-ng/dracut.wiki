@@ -1,8 +1,10 @@
-# local
+# Dracut module types/categories
 * shells 
-* block devices
-* filesystems 
-* utilities 
+* library (typically included by other dracut modules as a dependency and not directly)
+* filesystems (kernel module and corresponding user space utilities)
+* utilities  (no kernel module, just some user space utilities)
+
+# local
 
 | Module                    | Description                                                                                                                                   | Type       |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
