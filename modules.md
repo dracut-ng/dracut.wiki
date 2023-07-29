@@ -1,12 +1,11 @@
 # Dracut module types/categories
 * shell 
-* library (typically included by other dracut modules as a dependency and not directly)
+* library (usually included by other dracut modules as a dependency and not directly)
 * filesystems (kernel module and corresponding user space utilities for a filesystem)
 * device (kernel module and corresponding user space utilities for a device)
 * kernel (only kernel modules, no user space utilities)
 * utils (no kernel module, just some user space utilities)
-* meta
- 
+* meta (only for making decision which other modules to include)
 
 # local
 
@@ -62,7 +61,7 @@
 | syslog                    | Includes syslog capabilites                                                                                                                   | utils
 | terminfo                  | Includes a terminfo file                                                                                                                      | utils
 | udev-rules                | Includes udev and some basic rules                                                                                                            |
-| uefi-lib                  | Includes UEFI tools                                                                                                                           |
+| uefi-lib                  | Includes UEFI tools                                                                                                                           | library
 | usrmount                  |
 | virtfs                    | virtual filesystems ([9p](https://docs.kernel.org/filesystems/9p.html))                                                                       | filesystem |
 | virtiofs                  | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                                                 | filesystem |
