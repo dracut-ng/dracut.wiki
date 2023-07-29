@@ -4,7 +4,7 @@ The organization and categories of dracut modules below are only meant for gaini
 * shell 
 * library (usually included by other dracut modules as a dependency and not directly by user)
 * filesystems (kernel module and corresponding user space utilities for a filesystem)
-* device (kernel module and corresponding user space utilities for a device)
+* device (kernel module and corresponding user space utilities for a device).
 * kernel (only kernel modules, no user space utilities)
 * utils (no kernel module, just some user space utilities)
 * meta (only for making decision which other modules to include)
@@ -43,28 +43,28 @@ The organization and categories of dracut modules below are only meant for gaini
 | lvm                       | LVM devices                                                                                                                                   |
 | lvmthinpool-monitor       | Monitor LVM thinpool service                                                                                                                  |
 | masterkey                 | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)                                       |
-| mdraid                    | mdadm arrays                                                                                                                                  | device
+| mdraid                    | [kernel module for md raid cluster](https://docs.kernel.org/driver-api/md/md-cluster.html), [mdadm](https://repology.org/project/mdadm)                                                                                                                                 | device
 | mksh                      | [mksh](https://repology.org/project/mksh)                                                                                                     | shell      |
 | modsign                   | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
 | multipath                 | multipath devices                                                                                                                             | device
 | nvdimm                    | non-volatile DIMM devices                                                                                                                     | device
 | overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
 | ppcmac                    | thermal for PowerPC                                                                                                                           | device
-| qemu                      | kernel modules to boot inside qemu                                                                                                            | kernel
+| qemu                      | kernel modules to boot inside [qemu](https://repology.org/project/qemu/)                                                                                                            | kernel
 | lunmask                   | Masks LUN devices to select only ones which required to boot                                                                                  |
-| plymouth                  | boot splash via plymouth                                                                                                                      | utils
-| pollcdrom                 | CD-ROM polling                                                                                                                                |
+| plymouth                  | show splash via [plymouth](https://repology.org/project/plymouth/)                                                                                                                      | utils
+| pollcdrom                 | polls CD-ROM                                                                                                                                |
 | rescue                    | utilities for rescue mode (such as ping, ssh, vi, fsck.*)                                                                                     | utils
-| resume                    | Allows initramfs to resume from low-power state                                                                                               |
+| resume                    | resume from low-power state                                                                                               |
 | rootfs-block              | mount block device as rootfs                                                                                                                  | device
 | securityfs                | mount securityfs early                                                                                                                        | filesystem |
 | selinux                   | [selinux](https://docs.kernel.org/admin-guide/LSM/SELinux.html) policy                                                                        |
 | shutdown                  | Sets up hooks to run on shutdown                                                                                                              |
 | syslog                    | Includes syslog capabilites                                                                                                                   | utils
 | terminfo                  | Includes a terminfo file                                                                                                                      | utils
-| udev-rules                | Includes udev and some basic rules                                                                                                            |
+| udev-rules                | Includes udev and some basic rules                                                                                                            | library
 | uefi-lib                  | Includes UEFI tools                                                                                                                           | library
-| usrmount                  |
+| usrmount                  | mounts /usr
 | virtfs                    | virtual filesystems ([9p](https://docs.kernel.org/filesystems/9p.html))                                                                       | filesystem |
 | virtiofs                  | [virtiofs](https://docs.kernel.org/filesystems/virtiofs.html)                                                                                 | filesystem |
 | warpclock                 | Sets kernel's timezone and reset the system time if adjtime is set to LOCAL                                                                   |
