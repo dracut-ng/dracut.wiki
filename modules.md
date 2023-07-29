@@ -43,9 +43,9 @@ The organization and categories of dracut modules below are only meant for gaini
 | lvm                       | LVM devices                                                                                                                                   |
 | lvmthinpool-monitor       | Monitor LVM thinpool service                                                                                                                  |
 | masterkey                 | masterkey that can be used to decrypt other keys and [keyutils](https://repology.org/project/keyutils/)                                       |
-| mdraid                    | [kernel module for md raid cluster](https://docs.kernel.org/driver-api/md/md-cluster.html), [mdadm](https://repology.org/project/mdadm)                                                                                                                                 | device
+| mdraid                    | kernel module for [md raid cluster](https://docs.kernel.org/driver-api/md/md-cluster.html), [mdadm](https://repology.org/project/mdadm)                                                                                                                                 | device
 | mksh                      | [mksh](https://repology.org/project/mksh)                                                                                                     | shell      |
-| modsign                   | [kernel module signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
+| modsign                   | kernel module for [signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
 | multipath                 | multipath devices                                                                                                                             | device
 | nvdimm                    | non-volatile DIMM devices                                                                                                                     | device
 | overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
