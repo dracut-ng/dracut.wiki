@@ -1,6 +1,6 @@
 # Dracut module types/categories
 * shell 
-* library (usually included by other dracut modules as a dependency and not directly)
+* library (usually included by other dracut modules as a dependency and not directly by user)
 * filesystems (kernel module and corresponding user space utilities for a filesystem)
 * device (kernel module and corresponding user space utilities for a device)
 * kernel (only kernel modules, no user space utilities)
