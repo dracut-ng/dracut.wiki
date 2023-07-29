@@ -1,4 +1,6 @@
-# Dracut module types/categories
+The organization and categories of dracut modules below are only meant for gaining better understanding of what each module does. In the dracut source code, there are no specific types or categories for dracut modules. 
+
+# Dracut module types (categories)
 * shell 
 * library (usually included by other dracut modules as a dependency and not directly by user)
 * filesystems (kernel module and corresponding user space utilities for a filesystem)
