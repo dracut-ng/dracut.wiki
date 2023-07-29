@@ -3,10 +3,10 @@ The organization and categories of dracut modules below are only meant for gaini
 # Dracut module types (categories)
 * shell 
 * library (usually included by other dracut modules as a dependency and not directly by user)
-* filesystems (kernel module and corresponding user space utilities for a filesystem)
+* filesystems (kernel module and corresponding user-space utilities for a filesystem)
 * device (kernel module and corresponding user space utilities for a device).
-* kernel (only kernel modules, no user space utilities)
-* utils (no kernel module, just some user space utilities)
+* kernel (only kernel modules, no user-space utilities)
+* utils (no kernel module, only user-space utilities)
 * meta (only for making decision which other modules to include)
 
 # local
