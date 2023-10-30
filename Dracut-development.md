@@ -53,9 +53,9 @@ Dependencies for the generated initramfs:
  * udev. Forks of systemd's udev and related tools are unsupported.
  * switch_root, mount, blkid, kmod 
 
-# Running tests with docker (CI environment locally)
+# Running tests with docker
 
-Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
+This is how you can have CI environment locally. Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
 
 `$ cd <DRACUT_SOURCE>`
 
