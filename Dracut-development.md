@@ -69,7 +69,7 @@ Current directory should be at your local dracut directory. The following comman
  * opensuse 
  * ubuntu - deb packages, usually newer versions of software than debian
 
-# Notable test container minimal versions
+# Minimal versions of notable dependencies in test containers
  * bash - v5.1+
  * udev, systemd - v252+
  * glibc - v2.36+
