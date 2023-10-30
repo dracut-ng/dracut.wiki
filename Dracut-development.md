@@ -59,7 +59,7 @@ Current directory should be at your local dracut directory. The following comman
 
 `$ cd <DRACUT_SOURCE>`
 
-`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/gentoo /w/tools/test-github.sh w "01,03,11,15,16,62,98"`
+`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracutdevs/fedora /w/tools/test-github.sh w "04,01"`
 
 # Test containers 
  * arch - upstream regressions (e.g. systemd) usually show up here first
