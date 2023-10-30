@@ -64,9 +64,10 @@ Current directory should be at your local dracut directory. The following comman
 # Test containers 
  * arch - upstream regressions (e.g. systemd) usually show up here first
  * debian - deb packages, older versions of software
- * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this) 
- * gentoo - musl, openrc
+ * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
+ * gentoo - musl and openrc only available on this container
  * opensuse 
+ * ubuntu - deb packages, usually newer versions of software than debian
 
 # Notable test container minimal versions
  * bash - v5.1+
