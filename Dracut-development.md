@@ -8,7 +8,7 @@ If you need help with your PR and move this project forward, here are the people
 
 Admins: [Harald Hoyer](https://github.com/haraldh), [Jóhann B. Guðmundsson](https://github.com/johannbg)
 
-Write access: [Antonio Álvarez Feijoo](https://github.com/aafeijoo-suse), [Thomas Blume ](https://github.com/tblume)
+Write access: [Thomas Blume ](https://github.com/tblume)
 
 # Modules
 [Some general rules for writing modules](https://github.com/dracutdevs/dracut/blob/master/docs/HACKING.md#writing-modules)
