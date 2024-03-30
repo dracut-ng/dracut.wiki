@@ -46,7 +46,7 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 # Communication
 [Discussions](https://github.com/dracut-ng/dracut-ng/discussions)
 
-[Gitter (chat)](https://gitter.im/dracut-ng/Lobby)
+[Chat (Matrix)](https://matrix.to/#/#dracut-ng:matrix.org)
 
 # Presentations
 [Plumbers 2009 slides](https://blog.linuxplumbersconf.org/2009/slides/Harald-Hoyer-dracut.pdf)
