@@ -8,12 +8,6 @@ If you need help with your PR and move this project forward, here are the people
 
 Admins: [Laszlo Gombos](https://github.com/LaszloGombos), [Neal Gompa](https://github.com/Conan-Kudo)
 
-# Release notes 
-
-This section is contains a draft version of release notes for the next release (v100).
-
-This release adds compatibility with systemd v255.
-
 # Modules
 [Some general rules for writing modules](https://github.com/dracut-ng/dracut-ng/blob/main/docs/HACKING.md#writing-modules)
 
