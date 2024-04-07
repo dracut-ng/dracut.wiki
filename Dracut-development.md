@@ -65,9 +65,10 @@ This is how you can have CI environment locally. Current directory should be at 
  * arch - upstream regressions (e.g. systemd) usually show up here first
  * debian - deb packages, older versions of software
  * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
- * gentoo - musl and openrc only available on this container
- * opensuse 
+ * gentoo - 
+ * opensuse - 
  * ubuntu - deb packages, usually newer versions of software than debian
+ * alpine - musl and openrc only available on this container
 
 # Minimal versions of notable dependencies in test containers
  * bash - v5.1+
