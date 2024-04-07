@@ -53,6 +53,13 @@ Dependencies for the generated initramfs:
  * udev. Forks of systemd's udev and related tools are unsupported.
  * switch_root, mount, blkid, kmod 
 
+# Minimal versions of notable dependencies in test containers
+ * bash - v5.1+
+ * udev, systemd - v252+
+ * glibc - v2.36+
+ * musl - v1.2.3+
+ * linux-kernel - v6.1+
+
 # Running tests with docker
 
 This is how you can have CI environment locally. Current directory should be at your local dracut directory. The following command executes tests 04 and 01 inside a fedora container (yes, the 0 is significant).
@@ -60,6 +67,9 @@ This is how you can have CI environment locally. Current directory should be at 
 `$ cd <DRACUT_SOURCE>`
 
 `$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracut-ng/fedora /w/tools/test-github.sh w "04,01"`
+
+# Github Manual tests
+https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
 
 # Test containers 
  * arch - upstream regressions (e.g. systemd) usually show up here first
@@ -69,13 +79,3 @@ This is how you can have CI environment locally. Current directory should be at 
  * opensuse - 
  * ubuntu - deb packages, usually newer versions of software than debian
  * alpine - musl and openrc only available on this container
-
-# Minimal versions of notable dependencies in test containers
- * bash - v5.1+
- * udev, systemd - v252+
- * glibc - v2.36+
- * musl - v1.2.3+
- * linux-kernel - v6.1+
-
-# Github Manual tests
-https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
