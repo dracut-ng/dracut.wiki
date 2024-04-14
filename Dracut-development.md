@@ -76,6 +76,7 @@ https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
  * debian - deb packages, older versions of software
  * fedora - most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
  * gentoo - 
- * opensuse - 
+ * opensuse - network-legacy
  * ubuntu - deb packages, usually newer versions of software than debian
  * alpine - musl and openrc only available on this container
+ * void - runit
