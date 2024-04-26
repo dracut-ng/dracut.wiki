@@ -57,8 +57,13 @@ Dependencies for the generated initramfs:
  * bash - v5.1+
  * udev, systemd - v252+
  * glibc - v2.36+
- * musl - v1.2.3+
  * linux-kernel - v6.1+
+
+# Max versions of notable dependencies in test containers
+ * bash - v5.2+
+ * udev, systemd - v255+
+ * glibc - v2.39+
+ * linux-kernel - v6.8+
 
 # Running tests with docker
 
@@ -73,10 +78,10 @@ https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
 
 # Test containers 
  * arch - upstream regressions (e.g. systemd) usually shows up here first
- * debian - arm64 and amd64, deb packages, older versions of software
- * fedora - arm64 and amd64, most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
+ * debian (12) - arm64 and amd64, deb packages, older versions of software
+ * fedora (40) - arm64 and amd64, most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
  * gentoo - 
  * opensuse - network-legacy
- * ubuntu - deb packages, usually newer versions of software than debian
+ * ubuntu (24.04) - deb packages, usually newer versions of software than debian
  * alpine - musl and openrc only available on this container
  * void - runit
