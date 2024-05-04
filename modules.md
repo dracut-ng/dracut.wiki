@@ -78,21 +78,22 @@ The organization and categories of dracut modules below are only meant for gaini
 
 | Module                 | Description                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------ |
-| cifs                   | [CIFS](https://docs.kernel.org/admin-guide/cifs/index.html), [cifs-utils](https://repology.org/project/cifs-utils)|
-| fcoe                   | Adds support for Fibre Channel over Ethernet (FCoE)                                  |
-| fcoe-uefi              | Adds support for Fibre Channel over Ethernet (FCoE) in EFI mode                      |
-| ifcfg                  | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration |
-| iscsi                  | Adds support for iSCSI devices                                                       |
-| kernel-network-modules | Includes and loads kernel modules for network devices                                |
-| livenet                | Fetch live updates for SquashFS images                                               |
+| cifs                   | [CIFS](https://docs.kernel.org/admin-guide/cifs/index.html), [cifs-utils](https://repology.org/project/cifs-utils)
+| fcoe                   | Adds support for Fibre Channel over Ethernet (FCoE)                                  
+| fcoe-uefi              | Adds support for Fibre Channel over Ethernet (FCoE) in EFI mode                      
+| ifcfg                  | Includes /etc/sysconfig/network-scripts/* network scripts for network autogeneration 
+| iscsi                  | Adds support for iSCSI devices                                                       
+| kernel-network-modules | Includes and loads kernel modules for network devices                                
+| livenet                | Fetch live updates for SquashFS images                                               
 | nbd                    | kernel module for [Network Block Device](https://docs.kernel.org/admin-guide/blockdev/nbd.html), [nbd](https://repology.org/project/nbd)|
-| network                | Virtual module for network service providers                                         |
-| network-legacy         | Includes legacy networking tools support                                             |
+| network                | Virtual module for network service providers                                         
+| network-legacy         | Includes legacy networking tools support                                             
 | nfs                    | kernel module for [NFS](https://docs.kernel.org/admin-guide/nfs/index.html), [nfs-utils](https://repology.org/project/nfs-utils) |
-| nvmf                   | Adds support for NVMe over Fabrics devices                                           |
-| qemu-net               | Includes network kernel modules for QEMU environment                                 |
-| ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         |
-| url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          |
+| nvmf                   | Adds support for NVMe over Fabrics devices                                           
+| qemu-net               | Includes network kernel modules for QEMU environment                                 
+| ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         
+| url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          
+| network-manager        | [NetworkManager](https://repology.org/project/networkmanager)
 
 # systemd
 
