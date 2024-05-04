@@ -48,6 +48,7 @@ The organization and categories of dracut modules below are only meant for gaini
 | modsign                   | kernel module for [signing](https://docs.kernel.org/admin-guide/module-signing.html), [keyutils](https://repology.org/project/keyutils/)          |
 | multipath                 | multipath devices                                                                                                                             | device
 | nvdimm                    | non-volatile DIMM devices                                                                                                                     | device
+| numlock | turn Num Lock on                                                                                                                     | device
 | overlayfs                 | kernel module for [overlayfs](https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html)                                              | filesystem |
 | ppcmac                    | thermal for PowerPC                                                                                                                           | device
 | qemu                      | kernel modules to boot inside [qemu](https://repology.org/project/qemu/)                                                                                                            | kernel
@@ -116,6 +117,7 @@ These modules would require including a version of systemd into initramfs.
 | systemd-ask-password   | [systemd-ask-password](https://www.freedesktop.org/software/systemd/man/systemd-ask-password.html)
 | systemd-coredump       | [systemd-coredump](https://www.freedesktop.org/software/systemd/man/systemd-coredump.html)
 | systemd-creds          | [systemd-creds](https://www.freedesktop.org/software/systemd/man/systemd-creds.html)
+| systemd-cyptsetup      | [systemd-cyptsetup](https://www.freedesktop.org/software/systemd/man/latest/systemd-cryptsetup@.service.html)
 | systemd-hostnamed      | [systemd-hostnamed](https://www.freedesktop.org/software/systemd/man/systemd-hostnamed.html)
 | systemd-initrd         | [INITRD_INTERFACE](https://systemd.io/INITRD_INTERFACE/) 
 | systemd-integritysetup | [systemd-integritysetup](https://www.freedesktop.org/software/systemd/man/systemd-integritysetup.html)
@@ -143,8 +145,8 @@ These modules would require including a version of systemd into initramfs.
 | -------------------------- | ------------------------------------------------ |
 | systemd-network-management | Adds network management for systemd              |
 | systemd-networkd           |
-| connman                | [connman](https://repology.org/project/connman)
-| network-manager        | [NetworkManager](https://repology.org/project/networkmanager)
+| connman                    | [connman](https://repology.org/project/connman)
+| network-manager            | [NetworkManager](https://repology.org/project/networkmanager)
 
 # s390(x)
 
@@ -154,19 +156,16 @@ These modules would require including a version of systemd into initramfs.
 | cms        | mount z/VM CMS disks on s390  
 | dasd       |
 | dasd_mod   |
-| dasd_rules |
 | dcssblk    |
-| qeth_rules |
 | zfcp       | networking
-| zfcp_rules |
 | zipl       |
 | znet       | networking
 
 # test 
 
-| Module                     | Description                                      |
-| -------------------------- | ------------------------------------------------ |
-| test |               |
-| test-makeroot                |
-| test-root        |
+| Module        | Description                                      |
+| --------------| ------------------------------------------------ |
+| test          |               
+| test-makeroot |
+| test-root     |
 
