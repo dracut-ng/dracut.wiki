@@ -147,7 +147,6 @@ These modules would require including a version of systemd into initramfs.
 | systemd-network-management | Adds network management for systemd              |
 | systemd-networkd           |
 | connman                    | [connman](https://repology.org/project/connman)
-| network-manager            | [NetworkManager](https://repology.org/project/networkmanager)
 
 # s390(x)
 
