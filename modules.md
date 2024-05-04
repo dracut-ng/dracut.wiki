@@ -93,7 +93,6 @@ The organization and categories of dracut modules below are only meant for gaini
 | qemu-net               | Includes network kernel modules for QEMU environment                                 
 | ssh-client             | Includes [ssh and scp](https://repology.org/project/openssh) clients                                                         
 | url-lib                | Includes [curl](https://repology.org/project/curl) and SSL certs                                                          
-| network-manager        | [NetworkManager](https://repology.org/project/networkmanager)
 
 # systemd
 
@@ -147,6 +146,7 @@ These modules would require including a version of systemd into initramfs.
 | systemd-network-management | Adds network management for systemd              |
 | systemd-networkd           |
 | connman                    | [connman](https://repology.org/project/connman)
+| network-manager        | [NetworkManager](https://repology.org/project/networkmanager)
 
 # s390(x)
 
