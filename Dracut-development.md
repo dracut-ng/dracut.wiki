@@ -77,11 +77,11 @@ This is how you can have CI environment locally. Current directory should be at 
 https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
 
 # Test containers 
- * arch - upstream regressions (e.g. systemd) usually shows up here first
- * debian (12) - arm64 and amd64, deb packages, older versions of software
- * fedora (40) - arm64 and amd64, most complete (e.g. systemd-networkd is only installed here, some tests only run on this container) 
- * gentoo - 
- * opensuse - network-legacy
- * ubuntu (24.04) - deb packages, usually newer versions of software than debian
- * alpine - musl and openrc only available on this container
- * void - runit
+ * arch (rolling) - newest version of systemd, systemd-networkd
+ * debian (v12) - arm64 and amd64, deb packages, oldest versions of software
+ * fedora (v40) - arm64 and amd64, NetworkManager 
+ * gentoo (rolling) - 
+ * opensuse (rolling) - network-legacy
+ * ubuntu (v24.04) - deb packages, usually newer versions of software than debian
+ * alpine (v3.20) - musl, openrc
+ * void (rolling) - runit
