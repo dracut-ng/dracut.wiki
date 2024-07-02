@@ -80,8 +80,8 @@ https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
  * arch (rolling) - newest version of systemd, systemd-networkd
  * debian (v12) - arm64 and amd64, deb packages, oldest versions of software
  * fedora (v40) - arm64 and amd64, NetworkManager 
- * gentoo (rolling) - 
- * opensuse (rolling) - network-legacy
- * ubuntu (v24.04) - deb packages, usually newer versions of software than debian
+ * gentoo (rolling) - systemd-networkd (intentionally no NetworkManager)
+ * opensuse (rolling) - network-legacy and NetworkManager
+ * ubuntu (v24.04) - deb packages, usually newer versions of software than Debian, intentionally both NetworkManager and systemd-networkd
  * alpine (v3.20) - musl, openrc
  * void (rolling) - runit
