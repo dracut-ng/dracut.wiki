@@ -2,7 +2,7 @@ Welcome to the dracut-ng wiki! Dracut-NG is an event driven initramfs infrastruc
 
 # Dracut
 
-### [[Documentaion](https://dracut-ng.github.io/dracut.html)
+### [Documentaion](https://dracut-ng.github.io/dracut.html)
 ### [INTRODUCTION](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.asc)
 ### [USAGE](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.usage.asc)
 ### [DRACUT(8)](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.8.asc)
