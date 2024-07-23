@@ -54,16 +54,20 @@ Dependencies for the generated initramfs:
  * switch_root, mount, blkid, kmod 
 
 # Minimal versions of notable dependencies in test containers
- * bash - v5.1+
- * udev, systemd - v252+
- * glibc - v2.36+
- * linux-kernel - v6.1+
+ * udev, systemd - v252
+ * linux-kernel - v6.1
+ * bash - v5.1
+ * glibc - v2.36
+ * musl - 1.2.5
+ * eudev - 3.2.14
+ * busybox - 1.34
+ * qemu - 7.2
 
 # Max versions of notable dependencies in test containers
- * bash - v5.2+
- * udev, systemd - v255+
- * glibc - v2.39+
- * linux-kernel - v6.8+
+ * udev, systemd - v256
+ * linux-kernel - v6.9
+ * bash - v5.2
+ * glibc - v2.39
 
 # Running tests with docker
 
@@ -82,6 +86,6 @@ https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
  * fedora (v40) - arm64 and amd64, NetworkManager 
  * gentoo (rolling) - systemd-networkd (intentionally no NetworkManager)
  * opensuse (rolling) - network-legacy and NetworkManager
- * ubuntu (v24.04) - deb packages, usually newer versions of software than Debian, intentionally both NetworkManager and systemd-networkd
- * alpine (v3.20) - musl, openrc
- * void (rolling) - runit
+ * ubuntu (v24.04) - deb packages, usually newer than Debian, NetworkManager and systemd-networkd both installed
+ * alpine (v3.20) - musl, openrc, eudev
+ * void (rolling) - runit, eudev 
