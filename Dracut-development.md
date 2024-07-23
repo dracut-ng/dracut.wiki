@@ -64,7 +64,7 @@ Dependencies for the generated initramfs:
  * qemu - 7.2
 
 # Max versions of notable dependencies in test containers
- * udev, systemd - v256
+ * udev, systemd, ukify - v256
  * linux-kernel - v6.9
  * bash - v5.2
  * glibc - v2.39
