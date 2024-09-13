@@ -54,20 +54,18 @@ Dependencies for the generated initramfs:
  * switch_root, mount, blkid, kmod 
 
 # Minimal versions of notable dependencies in test containers
- * udev, systemd - v252
+ * udevadm - v251
+ * systemd - v252
  * linux-kernel - v6.1
  * bash - v5.1
- * glibc - v2.36
- * musl - 1.2.5
  * eudev - 3.2.14
  * busybox - 1.34
  * qemu - 7.2
 
 # Max versions of notable dependencies in test containers
  * udev, systemd, ukify - v256
- * linux-kernel - v6.9
+ * linux-kernel - v6.10
  * bash - v5.2
- * glibc - v2.39
 
 # Running tests with docker
 
