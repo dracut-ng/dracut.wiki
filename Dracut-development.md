@@ -8,16 +8,13 @@ If you need help with your PR and move this project forward, here are the people
 
 Admins: [Laszlo Gombos](https://github.com/LaszloGombos), [Neal Gompa](https://github.com/Conan-Kudo)
 
-# Modules
-[Some general rules for writing modules](https://github.com/dracut-ng/dracut-ng/blob/main/docs/HACKING.md#writing-modules)
-
 # Compatibility
 
 Expect compatibility preserved for
- - [documented](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.8.asc) dracut command line options
- - [documented](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.cmdline.7.asc) kernel command line options
- - [documented](https://github.com/dracut-ng/dracut-ng/wiki/modules) dracut module names
- - [documented](https://github.com/dracut-ng/dracut-ng/blob/main/man/dracut.modules.7.asc) dracut module interface
+ - dracut command line options
+ - kernel command line options
+ - dracut module names
+ - dracut module interface
 
 Do not expect compatibility preserved for
  - undocumented filenames and function names for dracut module implementations
