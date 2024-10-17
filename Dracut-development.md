@@ -70,7 +70,7 @@ This is how you can have CI environment locally. Current directory should be at 
 
 `$ cd <DRACUT_SOURCE>`
 
-`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracut-ng/fedora /w/tools/test-github.sh w "04,01"`
+`$ docker run -ti --rm --privileged -v /dev:/dev -v $PWD:/w ghcr.io/dracut-ng/fedora /w/test/test-github.sh w "10 11"`
 
 # Github Manual tests
 https://github.com/dracut-ng/dracut-ng/actions/workflows/manualtest.yml
