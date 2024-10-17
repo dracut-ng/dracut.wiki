@@ -47,8 +47,6 @@ According to [Wikipedia](http://en.wikipedia.org/wiki/Dracut,_Massachusetts), dr
 [Talk at FOSDEM 2010](http://laotzu.ftp.acc.umu.se/pub/debian-meetings/2010/fosdem10/high/Dracut_a_generic_modular_initramfs_generation_tool.ogv)
 
 # Development
-[Hacking](https://github.com/dracut-ng/dracut-ng/blob/main/docs/HACKING.md)
-
 [Repository](https://github.com/dracut-ng/dracut-ng.git)
 
 [Download](https://github.com/dracut-ng/dracut-ng/releases)
