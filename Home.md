@@ -34,11 +34,4 @@ See the [News](https://github.com/dracut-ng/dracut-ng/blob/main/NEWS.md) for inf
 
 [Download](https://github.com/dracut-ng/dracut-ng/releases)
 
-# Participate
-
-
-If you need help with your PR and move this project forward, here are the people you can contact:
-
-Admins: [Laszlo Gombos](https://github.com/LaszloGombos), [Neal Gompa](https://github.com/Conan-Kudo)
-nt)
 
