@@ -1,8 +1,13 @@
 Welcome to the dracut-ng wiki! Dracut-NG is an event driven initramfs infrastructure.
 
-# Dracut
+# Documentation
 
-### [DOCUMENTATION](https://dracut-ng.github.io/)
+[DOCUMENTATION](https://dracut-ng.github.io/)
+
+# Communication
+[Discussions](https://github.com/dracut-ng/dracut-ng/discussions)
+
+[Chat (Matrix)](https://matrix.to/#/#dracut-ng:matrix.org)
 
 The dracut (the tool) is used to create an initramfs image by copying tools and files from an installed system and combining it with the dracut framework, usually found in /usr/lib/dracut/modules.d.
 
@@ -23,11 +28,6 @@ They live in the modules subdirectory, and use functionality provided by dracut-
 Start by reading the [README](https://github.com/dracut-ng/dracut-ng/blob/main/README.md).
 
 See the [News](https://github.com/dracut-ng/dracut-ng/blob/main/NEWS.md) for information about changes in the releases.
-
-# Communication
-[Discussions](https://github.com/dracut-ng/dracut-ng/discussions)
-
-[Chat (Matrix)](https://matrix.to/#/#dracut-ng:matrix.org)
 
 # Development
 [Repository](https://github.com/dracut-ng/dracut-ng.git)
