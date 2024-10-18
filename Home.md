@@ -36,7 +36,6 @@ See the [News](https://github.com/dracut-ng/dracut-ng/blob/main/NEWS.md) for inf
 
 # Participate
 
-See the github issue tracker for things which still need to be done and [Hacking](https://github.com/dracut-ng/dracut-ng/blob/main/docs/HACKING.md) for some instructions on how to get started.
 
 If you need help with your PR and move this project forward, here are the people you can contact:
 
